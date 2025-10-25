@@ -1,4 +1,4 @@
-from merger import os  ,Document ,merged ,Inches ,pd 
+from merger import os  ,Document ,merged ,Inches ,pd , Name
 
 
 
