@@ -1,0 +1,3146 @@
+
+### **Alicyclic Chemistry**
+
+**1. Electrophilic Addition of Bromine to Cyclohexene**
+*   Anti addition of bromine.
+*   Bromonium ion intermediate.
+*   Forms trans-diaxial product.
+
+**2. Grobb Rearrangement**
+*   Concerted fragmentation.
+*   Breaks two bonds, forms new pi bond.
+*   Relieves ring strain.
+
+**3. Norbornane Solvolysis - Non-Classical Carbocation**
+*   Forms non-classical carbocation.
+*   Sigma-delocalized positive charge.
+*   Exo-specific nucleophilic attack.
+
+**4. Small Rings - Alpha-Carbocation Rearrangement**
+*   Adjacent carbocation opens cyclopropane.
+*   Ring expansion occurs.
+*   Cyclopropane acts as nucleophile.
+
+**5. Small Rings - Ring Opening**
+*   Relieves high angle strain.
+*   Can be ionic or radical.
+*   Vinyl cyclopropanes are reactive.
+
+**6. Small Rings - Ring Opening with Radical**
+*   Radical initiates opening.
+*   Forms a more stable, distanced radical.
+*   Used in radical cascades.
+
+**7. Trans-Decalin Epoxide Opening**
+*   Rigid conformation.
+*   Anti-periplanar attack required.
+*   Stereochemistry is predictable.
+
+**8. Transannular Bromination**
+*   Bromonium ion bridges across the ring.
+*   Occurs in large rings.
+*   Creates transannular (cross-ring) bonds.
+
+**9. Transannular Ring Closure**
+*   Reaction between groups on same large ring.
+*   Forms bridged bicyclic systems.
+*   Entropically favored intramolecular process.
+
+### **Alkenes**
+
+**10. Addition of Br2**
+*   Anti addition.
+*   Bromonium ion intermediate.
+*   Stereospecific.
+
+**11. Anti-Dihydroxylation**
+*   Anti addition of OH groups.
+*   Via epoxidation then hydrolysis.
+*   Uses peracid, then H3O+.
+
+**12. CCl3 + NaOH with Alkene (Carbene Formation)**
+*   Forms dichlorocarbene.
+*   Carbene adds to alkene.
+*   Forms dichlorocyclopropane.
+
+**13. Diels-Alder Cycloaddition**
+*   [4+2] cycloaddition.
+*   Concerted mechanism.
+*   Forms two new C-C bonds.
+
+**14. Diols from OsO4 to Aldehydes (IO4/H2O)**
+*   OsO4 gives syn-diol.
+*   Periodate (IO4-) cleaves diol.
+*   Forms carbonyl compounds (aldehydes/ketones).
+
+**15. Electrophilic Addition of Br2 and H2O**
+*   Bromonium ion intermediate.
+*   Water acts as nucleophile.
+*   Forms bromohydrin.
+
+**16. Electrophilic Addition of H2O**
+*   Acid-catalyzed (H3O+).
+*   Markovnikov addition.
+*   Carbocation intermediate.
+
+**17. Electrophilic Addition of HBr**
+*   Markovnikov addition.
+*   Proton first, then bromide.
+*   Carbocation intermediate.
+
+**18. Electrophilic Addition of HBr (Hydride Shift)**
+*   Carbocation rearranges.
+*   Hydride shift for stability.
+*   Forms more stable carbocation.
+
+**19. Formation by Dehydrogenation of Alcohols**
+*   Oxidation reaction.
+*   Uses reagent like PCC.
+*   Removes H2 from C-OH and adjacent C-H.
+
+**20. Formation by Elimination of Charged Leaving Group (Hofmann)**
+*   Bulky base preferred.
+*   Yields less substituted alkene (Hofmann).
+*   E2 mechanism.
+
+**21. Formation by Elimination of HHal from RHal (E2)**
+*   Strong base required.
+*   Anti-periplanar geometry.
+*   Can give Zaitsev or Hofmann product.
+
+**22. Free Radical Addition of HBr**
+*   Anti-Markovnikov addition.
+*   Requires peroxide (ROOR).
+*   Radical chain mechanism.
+
+**23. Hydroboration**
+*   Syn addition of B-H.
+*   Anti-Markovnikov regioselectivity.
+*   Borane adds to less substituted carbon.
+
+**24. I2 AgOAc, AcOH (dry) - Prevost Reaction**
+*   Anti diol derivative.
+*   Forms cyclic iodonium ion ester.
+*   Trans diaxial opening.
+
+**25. I2 AgOAc, AcOH (wet) - Woodward Reaction**
+*   Syn diol derivative.
+*   Involves carbocation intermediate.
+*   Syn nucleophilic capture.
+
+**26. Organoboranes to Alcohols**
+*   Oxidation with H2O2/NaOH.
+*   Replaces B with OH.
+*   Retains syn/anti-Markovnikov from hydroboration.
+
+**27. Oxymercuration to Form Alcohol**
+*   Markovnikov addition.
+*   No rearrangement.
+*   Demercuration with NaBH4.
+
+**28. Ozonolysis**
+*   Cleaves alkene.
+*   O3 then reductive (Zn/AcOH) or oxidative (H2O2) workup.
+*   Forms carbonyls (aldehydes/ketones).
+
+**29. Ozonolysis of Cyclohexene**
+*   Cleaves the C=C.
+*   Forms a 1,6-dialdehyde.
+*   Classic ring-opening transformation.
+
+**30. Syn-Dihydroxylation (OsO4)**
+*   Syn addition of OH groups.
+*   Catalytic OsO4 with co-oxidant (NMO).
+*   Forms 1,2-diols.
+
+### **Alkynes**
+
+**31. Addition of Hydrogen Halides**
+*   Markovnikov addition.
+*   Can add once or twice.
+*   Forms geminal dihalide via vinyl carbocation.
+
+**32. Hydration to Ketones (Markovnikov)**
+*   Acid-catalyzed (Hg2+).
+*   Enol tautomerizes to ketone.
+*   Markovnikov product (ketone).
+
+**33. Isomerisation**
+*   Terminal alkyne to internal alkyne.
+*   Base-catalyzed (e.g., NaNH2).
+*   Proton transfer via allene intermediate.
+
+**34. Reduction to E-alkene**
+*   Dissolving metal reduction (Na/NH3).
+*   Forms trans (E) alkene.
+*   Via radical anion intermediate.
+
+**35. Reduction to Z-alkene**
+*   Catalytic hydrogenation (Lindlar's catalyst).
+*   Syn addition.
+*   Forms cis (Z) alkene.
+
+### **Amines**
+
+**36. From Amides (LiAlH4)**
+*   Reduction of C=O to CH2.
+*   Powerful reducing agent.
+*   Converts amide to amine.
+
+**37. Gabriel Synthesis**
+*   Primary amine synthesis.
+*   Uses phthalimide alkylation.
+*   Prevents overalkylation.
+
+**38. Overalkylation**
+*   Problem with direct alkylation.
+*   Hard to stop at monoalkylation.
+*   Leads to mixture of amines.
+
+**39. Reduction of Azides - Staudinger Reaction**
+*   PPh3 reduces azide to amine.
+*   Forms phosphazene intermediate.
+*   Very clean, mild method.
+
+### **Aromatic Chemistry**
+
+**40. Add Iodine**
+*   Electrophilic aromatic substitution.
+*   Requires oxidizing agent (HNO3, HIO4).
+*   Oxidant regenerates I+ electrophile.
+
+**41. Aniline Preparation**
+*   Reduction of nitroarenes.
+*   Common reagents: Sn/HCl, Fe/HCl, H2/Pd.
+*   Nitro group is strong meta-director.
+
+**42. Alkylation via Organolithium**
+*   Direct deprotonation ortho to directing group.
+*   Forms aryl lithium intermediate.
+*   Reacts with electrophiles (e.g., CO2).
+
+**43. Azo Salts to CN, Br, Cl (Sandmeyer)**
+*   Diazonium salt conversion.
+*   Uses copper(I) salts (CuCN, CuBr, CuCl).
+*   Replaces N2+ with nucleophile.
+
+**44. Benzylic Bromination with NBS**
+*   Radical reaction at benzylic position.
+*   NBS provides constant, low Br2 concentration.
+*   Benzylic radical is stabilized by resonance.
+
+**45. Benzynes - Bergman Cyclisation (para-Benzyne)**
+*   Enediyne rearrangement to p-benzyne diradical.
+*   Diradical abstracts H from DNA.
+*   Antitumor antibiotic mode of action.
+
+**46. Benzynes - Diels-Alder Cycloaddition**
+*   Benzyne acts as a dienophile.
+*   Trapped by furan or anthracene.
+*   Forms a new bicyclic adduct.
+
+**47. Benzynes - Diels-Alder with Furan**
+*   Standard trap for benzyne.
+*   Forms a stable [4+2] adduct.
+*   Used to confirm benzyne generation.
+
+**48. Benzynes - Formation of Aniline from Bromobenzene**
+*   Bromobenzene to benzyne via strong base.
+*   Benzyne attacked by nucleophile (NH2-).
+*   Forms aniline after protonation.
+
+**49. Benzynes - Preparation from Azide**
+*   Thermal decomposition of aryl azide.
+*   Loss of N2 generates benzyne.
+*   Concerted, neat reaction.
+
+**50. Benzynes - Preparation from Halobenzene and Strong Base**
+*   Eliminates HX from ortho-halo aniline.
+*   Requires a very strong base (e.g., NaNH2).
+*   Classic benzyne formation method.
+
+**51. Benzynes - Preparation from Lithium Exchange**
+*   Halogen-metal exchange with RLi.
+*   Ortho-deprotonation creates lithium intermediate.
+*   Elimination of LiX gives benzyne.
+
+**52. Benzynes - Preparation from Triflate with SiMe3 Group**
+*   Fluoride-induced elimination.
+*   Forms benzyne via silyl triflate intermediate.
+*   Mild, fluoride-catalyzed method.
+
+**53. Benzynes - Preparation via Fragmentation**
+*   Fragmentation of anionic species.
+*   Often involves strained ring systems.
+*   Loss of a leaving group generates benzyne.
+
+**54. Benzynes - Preparation via Oxidative Fragmentation**
+*   Oxidation of 1-aminobenzotriazole.
+*   Lead tetraacetate or other oxidants used.
+*   Clean, high-yielding benzyne generation.
+
+**55. Birch Reduction to Dialkene**
+*   Dissolving metal reduction (Li, Na in NH3).
+*   Adds electrons to aromatic ring.
+*   Forms unconjugated 1,4-cyclohexadiene.
+
+**56. Blanc Reaction - Addition of CH2Cl to Benzene**
+*   Chloromethylation of arene.
+*   Electrophile is CH2Cl+ from HCl + HCHO.
+*   Installs -CH2Cl group (benzyl chloride).
+
+**57. Chromium Complex Formation**
+*   (Arene)Cr(CO)3 complex.
+*   Chromium coordinates to arene ring.
+*   Activates ring toward nucleophilic attack.
+
+**58. Chromium Complex Reacting with Alkoxide**
+*   Nucleophilic addition to the arene ring.
+*   Alkoxide adds to complexed carbon.
+*   Forms anionic cyclohexadienyl intermediate.
+
+**59. Chromium Complex Reacting with Nucleophile**
+*   Arene becomes electrophilic.
+*   Nucleophile adds, forming dienyl anion.
+*   Oxidation releases product and Cr.
+
+**60. Fischer Indole Synthesis**
+*   Converts aryl hydrazones to indoles.
+*   Acid-catalyzed rearrangement.
+*   [3,3]-sigmatropic step key.
+
+**61. Fluorination (Using Diazonium Salt and BF4)**
+*   Balz-Schiemann reaction.
+*   Diazonium tetrafluoroborate salt heated.
+*   Decomposes to aryl fluoride and BF3.
+
+**62. Fluorination by SNAr**
+*   Requires very activated arene (e.g., nitro-substituted).
+*   Halogen exchange with F-.
+*   Aromatic addition-elimination mechanism.
+
+**63. Fluorination using "F+"**
+*   Electrophilic fluorination.
+*   Uses reagents like Selectfluor or F2.
+*   Requires activated arene (phenol, aniline).
+
+**64. Fluorination- Bamberger Reaction**
+*   Rearrangement of N-phenylhydroxylamines.
+*   Acid-catalyzed with HF.
+*   Forms ortho- and para-fluoroanilines.
+
+**65. Formation of Azo Salts**
+*   Diazotization of primary aromatic amines.
+*   Uses NaNO2, strong acid (HCl).
+*   Forms Ar-N2+ X- (diazonium salt).
+
+**66. Formation of Benzoic Acid**
+*   Oxidation of alkyl side-chain.
+*   Uses KMnO4, heat.
+*   Requires benzylic hydrogen.
+
+**67. Formylation by Vilsmeier Reaction**
+*   Formylation of activated arenes (e.g., anilines, phenols).
+*   Reagent: POCl3 + DMF.
+*   Electrophile is chloroiminium ion.
+
+**68. Formylation using ArLi**
+*   Ortholithiation followed by DMF.
+*   Nucleophilic addition to DMF.
+*   Hydrolysis gives aldehyde.
+
+**69. Formylation - Methyl Group to Aldehyde**
+*   Oxidation of methyl group.
+*   Uses CrO3, Ac2O (Étard reaction) or other oxidants.
+*   Stops at aldehyde.
+
+**70. Formylation - Reimer-Tiemann Reaction**
+*   Formylation of phenols.
+*   Uses CHCl3, NaOH.
+*   Electrophile is dichlorocarbene.
+
+**71. Friedel-Crafts Thermodynamic Product - Three Meta Substituents**
+*   Bulky substituents favor meta position.
+*   Meta is sterically less hindered.
+*   Thermodynamic control under forcing conditions.
+
+**72. Friedel-Crafts Acylation**
+*   Electrophilic aromatic substitution.
+*   Electrophile is acylium ion (R-C≡O+).
+*   Lewis acid catalyst (AlCl3) required.
+
+**73. Friedel-Crafts Alkylation**
+*   Electrophilic aromatic substitution.
+*   Electrophile is carbocation.
+*   Prone to rearrangement and overalkylation.
+
+**74. Furan Diels-Alder Reaction**
+*   Furan is a good diene.
+*   Reacts with dienophiles.
+*   Adduct can be unstable and retro-Diels-Alder.
+
+**75. Furan - Nitration using AcONO2**
+*   Mild nitration conditions.
+*   Protects acid-sensitive furan ring.
+*   Electrophilic aromatic substitution.
+
+**76. Furan - Reaction with Br2 in Methanol**
+*   Electrophilic addition, not substitution.
+*   Opens the furan ring.
+*   Forms a 2,5-dimethoxy-2,5-dihydrofuran derivative.
+
+**77. Gatterman-Koch Formylation**
+*   Formylation of benzene.
+*   Uses CO, HCl, AlCl3, CuCl.
+*   Electrophile is formyl cation (H-C≡O+).
+
+**78. Halogenation**
+*   Electrophilic aromatic substitution.
+*   Electrophile is X+ (from X2 + FeX3).
+*   Lewis acid catalyst (FeX3) required.
+
+**79. Heck Reaction**
+*   Palladium-catalyzed coupling.
+*   Couples aryl/vinyl halide with alkene.
+*   Forms a new C-C bond, trans-product favored.
+
+**80. Iodination via Metal-Halogen Exchange**
+*   Directed ortho-metalation.
+*   Iodine acts as a blocking group.
+*   Can be removed or exchanged later.
+
+**81. NArS Alkylation to Chromium Complex**
+*   Nucleophilic Aromatic Substitution.
+*   Chromium complex activates ring.
+*   Alkylation on the arene ring.
+
+**82. Nitration**
+*   Electrophilic aromatic substitution.
+*   Electrophile is NO2+ (from HNO3/H2SO4).
+*   Mixed acid generates nitronium ion.
+
+**83. Ortholithiation then React with Amide**
+*   Directed ortho-metalation.
+*   Strong base (RLi) deprotonates ortho to directing group.
+*   Amide electrophile gives ketone after hydrolysis.
+
+**84. Ortholithiation to Add Carboxylic Acid Group**
+*   Directed ortho-metalation.
+*   Quench with CO2 gas.
+*   Acidification gives ortho-substituted benzoic acid.
+
+**85. Phenol Electrophilic Substitution of Halide**
+*   OH group is strong ortho/para director.
+*   Highly activated toward electrophiles.
+*   Can lead to over-substitution.
+
+**86. Phenol Preparation from Azo-Salts and Water**
+*   Diazonium salt hydrolysis.
+*   Heat diazonium salt in aqueous solution.
+*   Replaces N2+ with OH.
+
+**87. Preparation of Phenol from Grignard Reagent and O2**
+*   Grignard reagent (ArMgX) reacts with O2.
+*   Forms hydroperoxide intermediate.
+*   Acidic workup gives phenol.
+
+**88. Preparation of Phenol from H3O+ and O2**
+*   Oxidation of arene (cumene process).
+*   Autoxidation of cumene to hydroperoxide.
+*   Acid-catalyzed rearrangement to phenol/acetone.
+
+**89. Preparation of Phenol- Baeyer-Villiger Reaction**
+*   Oxidation of aryl ketones.
+*   Peracid inserts O, forms ester (aryl acetate).
+*   Ester hydrolysis gives phenol.
+
+**90. Preparation of Phenol- Dakin Reaction**
+*   Oxidation of ortho-/para-hydroxybenzaldehyde.
+*   Uses H2O2, base.
+*   Converts aldehyde to phenol.
+
+**91. Preparation of Phenol- Fries Rearrangement**
+*   Rearrangement of phenyl esters.
+*   Lewis acid catalyst (AlCl3).
+*   Migrates acyl group to ortho/para position.
+
+**92. Pyridine Synthesis (Guareschi)**
+*   Condensation of cyanoacetamide with β-diketones.
+*   Forms 2-pyridone derivatives.
+*   Involves ring closure.
+
+**93. Pyridine Synthesis (Paal-Knorr)**
+*   Condensation of 1,5-dicarbonyls with NH3.
+*   Cyclodehydration reaction.
+*   Classic synthesis of substituted pyridines.
+
+**94. Pyridine- Catalyst for Acylation Reactions**
+*   Pyridine is a weak base and nucleophile.
+*   Acts as a catalyst in acyl transfer.
+*   Nucleophilic catalysis mechanism.
+
+**95. Pyridine- Reaction with PCl2**
+*   Forms phosphonitrile derivatives.
+*   Chlorophosphines react with pyridine.
+*   Can form dimers or trimers (P2N2, P3N3 rings).
+
+**96. Pyridine- Removal of Oxide from Pyridine-N-Oxide**
+*   Reduction of N-oxide.
+*   Uses PCl3, P(OEt)3, or other P(III) reagents.
+*   Back to pyridine.
+
+**97. Pyridine-N-Oxide Formation**
+*   Oxidation of pyridine.
+*   Uses peracids (e.g., mCPBA).
+*   Activates ring for electrophilic substitution.
+
+**98. Pyridines- Chichibabin Reaction to Form Amino Pyridine**
+*   Nucleophilic amination of pyridine.
+*   Uses NaNH2, heat.
+*   Forms 2-aminopyridine or 4-aminopyridine.
+
+**99. Pyridines- Electrophilic Substitution with Pyridine-N-Oxide**
+*   N-oxide activates the ring.
+*   Electrophiles add at C2 or C4.
+*   Allows substitution on deactivated ring.
+
+**100. Pyridines- Nitration of Pyridone**
+*   Pyridone is an activated system.
+*   Nitration occurs on the carbonyl oxygen.
+*   Tautomerizes to nitro-pyridone.
+
+**101. Pyridines- Nucleophilic Substitution**
+*   Pyridine is deactivated to electrophiles.
+*   Activated toward nucleophiles at C2/C4.
+*   Aromatic addition-elimination (SNAr).
+
+**102. Pyridines- Pyridine-N-Oxide- Activates Electrophilic Substitution**
+*   N-oxide donates electron density to ring.
+*   Makes ring more reactive to EAS.
+*   Directs to C2 and C4 positions.
+
+**103. Pyridines- Reaction of Halopyridines with Nucleophiles**
+*   SNAr reaction.
+*   Halogen at C2 or C4 is activated.
+*   Good leaving group.
+
+**104. Pyridines- Reaction of Pyridinium Salts with Nucleophiles**
+*   Nucleophilic addition at C2.
+*   Forms dihydropyridine intermediate.
+*   Can re-aromatize (e.g., with oxidant).
+
+**105. Pyridines- Reduction of Pyridinium Salts**
+*   Selective reduction to piperidine.
+*   Uses NaBH4 or other hydride sources.
+*   Reduces C=N+ bond.
+
+**106. Pyrrole Synthesis- Hantzsch**
+*   Condensation of β-ketoesters with α-haloketones and NH3.
+*   Forms substituted pyrroles.
+*   Knorr pyrrole synthesis is a variant.
+
+**107. Pyrrole Synthesis- Knorr**
+*   Condensation of a α-aminoketone with a β-diketone.
+*   Cyclodehydration reaction.
+*   Classic route to pyrroles.
+
+**108. Pyrrole Synthesis- Paal-Knorr**
+*   Condensation of 1,4-dicarbonyls with primary amines.
+*   Cyclodehydration reaction.
+*   Versatile synthesis of substituted pyrroles.
+
+**109. Pyrrole- Polymerisation**
+*   Pyrrole is easily oxidized.
+*   Electropolymerization forms conductive films.
+*   Forms poly(pyrrole), a conducting polymer.
+
+**110. Pyrrole- Porphyrin Ring Synthesis**
+*   Condensation of pyrroles with aldehydes.
+*   Macrocyclic tetramer formation.
+*   Self-assembly process.
+
+**111. Pyrrole- Vilsmeier Reaction (Acylation)**
+*   Electrophilic substitution at C2.
+*   Uses POCl3 + DMF.
+*   Forms pyrrole-2-carbaldehyde.
+
+**112. SNAr - Addition of Hydrazine (NHNH2)**
+*   Nucleophilic Aromatic Substitution.
+*   Activated ring (NO2 groups).
+*   Hydrazine acts as nucleophile.
+
+**113. SRN1 - Addition of Enolates to Halobenzenes**
+*   Unimolecular Radical Nucleophilic Substitution.
+*   Chain reaction via radical anions.
+*   Works with enolates and other nucleophiles.
+
+**114. Skraup Synthesis of Quinolines**
+*   Condensation of aniline, glycerol, acid, oxidant.
+*   Forms quinoline ring system.
+*   Dehydration, cyclization, oxidation steps.
+
+**115. Stille Reaction**
+*   Palladium-catalyzed coupling.
+*   Couples organostannanes with organic halides.
+*   Mild conditions, good functional group tolerance.
+
+**116. Sulphonation**
+*   Electrophilic aromatic substitution.
+*   Electrophile is SO3 (from H2SO4 or oleum).
+*   Reversible reaction.
+
+**117. Suzuki Reaction**
+*   Palladium-catalyzed coupling.
+*   Couples organoboronic acids with organic halides.
+*   Mild, widely used, low toxicity.
+
+**118. Tetrahydroisoquinoline Synthesis Pictet-Spengler Reaction**
+*   Cyclization of β-arylethylamine with aldehyde.
+*   Acid-catalyzed imine formation then cyclization.
+*   Forms tetrahydroisoquinoline core.
+
+**119. Vicarious Nucleophilic Substitution**
+*   Nucleophilic substitution on nitroarenes.
+*   Nucleophile carries a leaving group.
+*   Leaves a substituted product (e.g., CH2CN).
+
+### **Biological Chemistry**
+
+**120. Enamine Chemistry- Aldolase Type I**
+*   Forms enamine from Schiff base.
+*   Enamine acts as nucleophile in aldol.
+*   No metal ions required.
+
+**121. Formation of Glycosidic Bond**
+*   Links sugar hemiacetal to alcohol.
+*   Acid-catalyzed SN1 or SN2 mechanism.
+*   Forms acetal (glycoside).
+
+**122. Nature's Reagents- ATP- Activation of Alcohols**
+*   ATP transfers AMP to alcohol.
+*   Forms a reactive phosphoester.
+*   "Activates" alcohol for nucleophilic substitution.
+
+**123. Nature's Reagents- Biotin- Carboxylation**
+*   Carries CO2 as N-carboxybiotin.
+*   Transfers CO2 to nucleophilic carbons.
+*   Key in carboxylation reactions (e.g., acetyl-CoA to malonyl-CoA).
+
+**124. Nature's Reagents- CoASH- Acylation**
+*   Thiol group acts as nucleophile.
+*   Forms thioesters (e.g., acetyl-CoA).
+*   Thioesters are high-energy compounds.
+
+**125. Nature's Reagents- NADP+- Hydride Acceptor**
+*   Oxidizing agent.
+*   Accepts H- (hydride) from substrates.
+*   Reduced to NADPH.
+
+**126. Nature's Reagents- NADPH- Hydride Donor**
+*   Reducing agent.
+*   Donates H- (hydride) to substrates.
+*   Oxidized to NADP+.
+
+**127. Nature's Reagents- Pyridoxal- Decarboxylation**
+*   Forms Schiff base with amino acids.
+*   Stabilizes carbanion for decarboxylation.
+*   Key in amino acid metabolism.
+
+**128. Nature's Reagents- Pyridoxal- Reductive Amination**
+*   Transaminase cofactor.
+*   Interconverts amino acids and keto acids.
+*   Involves pyridoxamine intermediate.
+
+**129. Nature's Reagents- SAM- Methylation**
+*   Biological methylating agent.
+*   Sulfonium ion is electrophilic.
+*   SN2 methylation of nucleophiles.
+
+**130. Nature's Reagents- TPP- Umpolung Chemistry**
+*   Thiamine pyrophosphate cofactor.
+*   Stabilizes carbanion (ylid) form.
+*   Reverses polarity (umpolung) of carbonyl carbon.
+
+**131. RNA Hydrolysis**
+*   Base-catalyzed transesterification.
+*   2'-OH attacks phosphate, forming 2',3'-cyclic phosphate.
+*   RNA is less stable than DNA.
+
+### **Carbenes**
+
+**132. (Carbenoid) Simmons-Smith Cyclopropanation**
+*   ICH2ZnI acts as carbenoid.
+*   Stereospecific syn addition to alkene.
+*   Forms cyclopropane.
+
+**133. 1,2-Shift to Form Alkene**
+*   Carbene rearrangement.
+*   Alkyl group migrates with its electron pair.
+*   Forms an alkene (e.g., from vinyl carbene).
+
+**134. 1,2-Shift to Form Alkyne**
+*   Carbene adjacent to alkyne.
+*   Hydrogen migration.
+*   Extends alkyne chain.
+
+**135. 1,2-Shift with 3-Membered Ring**
+*   Cyclopropylcarbene rearrangement.
+*   Ring expansion to cyclobutene.
+*   Driven by ring strain relief.
+
+**136. Addition to Alkenes- Singlet (Concerted Mechanism)**
+*   Stereospecific syn addition.
+*   Singlet carbene has paired spins.
+*   Concerted formation of two C-C bonds.
+
+**137. Addition to Alkenes- Triplet (Stepwise Mechanism)**
+*   Non-stereospecific addition.
+*   Triplet carbene has two unpaired electrons.
+*   Stepwise radical mechanism.
+
+**138. Arndt-Eistert to Form Ester**
+*   Homologation of carboxylic acids.
+*   RCOCl + CH2N2 gives diazoketone.
+*   Ag2O catalyzes Wolff rearrangement to ketene, then ester.
+
+**139. C-H Insertion**
+*   Carbene inserts into C-H bond.
+*   Concerted process.
+*   Forms new C-C bond.
+
+**140. C-H Insertion to Form Three-Membered Ring**
+*   Intramolecular C-H insertion.
+*   Carbene close to C-H bond.
+*   Forms fused cyclopropane.
+
+**141. Carbenoids Rh2(OAc)4 Cyclisation**
+*   Rhodium catalysts decompose diazo compounds.
+*   Forms metal-bound carbenoid.
+*   Enables selective intramolecular C-H insertion/cyclopropanation.
+
+**142. Eschenmoser Fragmentation**
+*   Base-induced fragmentation of epoxy ketone or similar.
+*   Generates an alkyne and a carbonyl compound.
+*   Involves carbene or ylid intermediate.
+
+**143. Ester Formation from Alcohols**
+*   Not a typical carbene reaction.
+*   Standard Fischer esterification (acid + alcohol).
+*   Or from acid chlorides.
+
+**144. Generation from RNNHTs followed by C-H Insertion**
+*   Shapiro reaction variant.
+*   Tosylhydrazone salt decomposition.
+*   Generates carbene for insertion.
+
+**145. Intramolecular C-H Insertion on Alkene to Form Alkyne**
+*   Vinyl carbene intermediate.
+*   1,2-H shift occurs.
+*   Converts alkene to alkyne.
+
+**146. Nucleophilic Addition**
+*   Nucleophilic carbenes (e.g., N-heterocyclic carbenes, NHCs).
+*   Act as catalysts (e.g., in benzoin condensation).
+*   Add to carbonyls.
+
+**147. Preparation from Acyl Chloride and Diazomethane**
+*   Forms diazoketone (Arndt-Eistert first step).
+*   RCOCl + CH2N2 -> RCOCHN2.
+*   Must be done carefully (CH2N2 is toxic/explosive).
+
+**148. Preparation from Bicyclic Compound- Gives Naphthalene**
+*   Decomposition of diazo compound in polycyclic system.
+*   Carbene insertion/elimination gives aromatic product (naphthalene).
+
+**149. Preparation from CCl3H (Alpha-Elimination)**
+*   Strong base (e.g., NaOH) on CHCl3.
+*   Alpha-elimination of HCl.
+*   Forms :CCl2 (dichlorocarbene).
+
+**150. Preparation from Diazo Compounds**
+*   Thermal or photochemical loss of N2.
+*   Common carbene precursor.
+*   R2C=N2 -> R2C: + N2.
+
+**151. Preparation from Ketenes**
+*   Photochemical cleavage of ketene.
+*   R2C=C=O -> R2C: + CO.
+*   Not a common method.
+
+**152. Preparation from Tosyl Hydrazines**
+*   Bamford-Stevens reaction.
+*   Tosylhydrazone base decomposition.
+*   Generates carbene or carbenoid.
+
+**153. Preparation of Diazo Compounds**
+*   From amines via diazotization (aliphatic).
+*   Or from N-alkyl-N-nitroso compounds.
+*   From ketones via tosylhydrazones.
+
+**154. Preparation of Diazomethane**
+*   From N-methyl-N-nitroso compounds (e.g., NMU).
+*   Base-induced decomposition.
+*   Highly toxic and explosive gas.
+
+**155. Reaction of Diazomethane with Carboxylic Acids**
+*   Forms methyl ester.
+*   Acid protonates CH2N2 to CH3N2+.
+*   SN2 attack by carboxylate gives ester + N2.
+
+**156. Reaction with Benzene to Form Cycloheptatriene**
+*   Carbene adds to benzene ring.
+*   Forms norcaradiene/cycloheptatriene system.
+*   Buchner reaction.
+
+**157. Reaction with Phenol to Form Aldehyde**
+*   Reimer-Tiemann reaction.
+*   Dichlorocarbene with phenol.
+*   Forms ortho-hydroxybenzaldehyde.
+
+**158. Reaction with Pyrrole to Form Pyridine**
+*   Carbene insertion into pyrrole ring.
+*   Ring expansion occurs.
+*   Forms pyridine derivative.
+
+**159. Simmons-Smith Reaction**
+*   Cyclopropanation with ICH2ZnI.
+*   Stereospecific syn addition.
+*   Carbenoid, not free carbene.
+
+**160. Wolff-Rearrangement- Add an Extra CH2 to a Ketone**
+*   Diazo ketone -> ketene via Wolff rearrangement.
+*   Ketene trapped by nucleophile (H2O -> acid, ROH -> ester).
+*   Homologates carboxylic acid derivative.
+
+### **Conjugate Addition**
+
+**161. Alcohol as Nucleophile (Acid Catalyst)**
+*   Conjugate addition to enone.
+*   Acid protonates enone, increasing electrophilicity.
+*   Forms β-alkoxy carbonyl.
+
+**162. Alcohol as Nucleophile (Base Catalyst)**
+*   Alkoxide ion as nucleophile.
+*   Direct conjugate addition (Michael addition).
+*   Forms β-alkoxy carbonyl.
+
+**163. Ammonia as Nucleophile**
+*   Ammonia adds to α,β-unsaturated systems.
+*   Forms β-amino carbonyl (Michael addition).
+*   Can lead to over-addition.
+
+**164. Cyanohydrin Addition to Unsaturated Ketone**
+*   CN- adds to β-carbon of enone.
+*   Forms β-cyano carbonyl.
+*   Stabilized enolate can be alkylated.
+
+**165. Intramolecular**
+*   Rapid, entropically favored.
+*   Forms rings (5 or 6-membered preferred).
+*   Key step in many natural product syntheses.
+
+**166. Organometallic as Nucleophile**
+*   Gilman reagents (R2CuLi) are best.
+*   Grignards may add 1,2- instead.
+*   Forms β-alkylated carbonyl.
+
+**167. Primary Amine as Nucleophile**
+*   Forms β-amino carbonyl (Michael addition).
+*   Amine is a good nucleophile.
+*   Product is a 1,5-dicarbonyl equivalent after hydrolysis.
+
+**168. Resonance in Alpha-Beta Saturated Carbonyls**
+*   Enolate resonance stabilizes anion.
+*   Negative charge delocalized over O and Cα.
+*   Makes β-carbon electrophilic.
+
+**169. Secondary Amine as Nucleophile**
+*   Forms enamine after addition/tautomerization.
+*   Enamine can undergo further reactions (e.g., Stork alkylation).
+*   Forms β-amino carbonyl initially.
+
+**170. To Alpha-Beta Unsaturated Nitro-Group**
+*   Nitro group is a strong electron-withdrawer.
+*   Excellent Michael acceptor.
+*   Forms β-substituted nitro compounds.
+
+### **Cyclisation**
+
+**171. Carbanion Based - Diethyl Malonate to Form Small Rings**
+*   Dieckmann condensation variant.
+*   Intramolecular Claisen on diesters.
+*   Forms β-ketoesters, decarboxylation gives ketone.
+
+**172. Carbanion Based - Sulphur Stabilised Anions to Form Rings**
+*   Sulfur stabilizes α-anions.
+*   Intramolecular alkylation.
+*   Forms rings of various sizes.
+
+**173. Carbanion Based - Thorpe-Zeigler Reaction**
+*   Intramolecular Claisen for ketones.
+*   Dinitrile with base undergoes cyclization.
+*   Forms cyclic enamine, hydrolyzes to ketone.
+
+**174. Carbanion Based- Dieckmann Cyclisation**
+*   Intramolecular Claisen condensation.
+*   Diester with base forms cyclic β-ketoester.
+*   Forms 5- or 6-membered rings.
+
+**175. Carbanion Based- Intramolecular Aldol**
+*   Dicarbonyl compound with base.
+*   Enolate attacks internal carbonyl.
+*   Forms cyclic aldol product.
+
+**176. Carbanion Based- Michael Addition Followed by Internal Aldol**
+*   Robinson annulation key steps.
+*   Michael addition creates dicarbonyl system.
+*   Intramolecular aldol closes the ring.
+
+**177. Carbanion Based- Using Sulphones to Form Rings**
+*   Sulfone-stabilized carbanions are nucleophilic.
+*   Intramolecular alkylation (Julia-Lythgoe).
+*   Forms rings, then desulfonation gives alkene.
+
+**178. Carbanion Based- Using Sulphur Ylids to Form Rings**
+*   Sulfur ylids are nucleophilic.
+*   Can undergo intramolecular cyclopropanation or epoxidation.
+*   Forms small rings.
+
+**179. Carbocation Cyclisation**
+*   Initiated by acid or Lewis acid.
+*   Olefin or alkyne attacks carbocation.
+*   Forms cyclic carbocation, then terminates.
+
+**180. Radical Based - Hoffmann-Loeffler-Freytag Reaction**
+*   N-haloamine under light/heat.
+*   Hydrogen abstraction by nitrogen radical.
+*   Cyclization to pyrrolidine.
+
+**181. Radical Cyclisation**
+*   Radical adds to alkene/alkyne.
+*   Forms new C-C bond, new radical.
+*   Terminates to give cyclic product.
+
+**182. Ring Closure of Homoallyl Cations**
+*   Cation beta to double bond.
+*   Double bond attacks cationic center.
+*   Forms cyclopropane ring (cyclopropylcarbinyl cation).
+
+### **Enols and Enolates**
+
+**183. Carboxylic Acids from Ketones (Bromoform)**
+*   Haloform reaction.
+*   Methyl ketone + X2/OH- -> trihalomethyl ketone.
+*   Cleavage to carboxylic acid + CHX3.
+
+**184. Claisen Condensation**
+*   Ester + enolate (from same ester).
+*   Forms β-ketoester.
+*   Requires equivalent of base.
+
+**185. Decarboxylation**
+*   Loss of CO2 from β-ketoacids.
+*   Occurs readily upon heating.
+*   Forms enol, then tautomerizes to ketone.
+
+**186. Malonate with I2**
+*   Iodination of enolate.
+*   Forms α-iodomalonate.
+*   Can be displaced by nucleophiles.
+
+**187. Mannich Reaction to Form Amines**
+*   Ketone + aldehyde + secondary amine.
+*   Forms β-aminoketone.
+*   Iminium ion electrophile.
+
+**188. Robinson Ring Annulation**
+*   Michael addition + intramolecular aldol.
+*   Builds fused 6-membered rings.
+*   Key for steroid synthesis.
+
+### **Epoxides**
+
+**189. Nucleophilic Attack On**
+*   SN2 mechanism.
+*   Nucleophile attacks less substituted carbon.
+*   Anti stereochemistry.
+
+**190. Preparation by Conjugate Addition**
+*   Via α,β-epoxy carbonyls.
+*   From Darzens reaction.
+*   Or from Weitz-Scheffer epoxidation (peroxide + α,β-unsaturated carbonyl).
+
+**191. Preparation from Beta-Halocarbonyl Compounds (Darzens)**
+*   α-Haloester + carbonyl compound.
+*   Aldol-type then SN2 ring closure.
+*   Forms α,β-epoxy ester (glycidic ester).
+
+**192. Preparation from Halohydrins**
+*   Intramolecular SN2.
+*   Base deprotonates OH, O- attacks carbon.
+*   Forms epoxide.
+
+**193. Preparation from mCPBA (Epoxidation)**
+*   Syn addition to alkene.
+*   Concerted mechanism.
+*   Stereospecific.
+
+### **Free Radicals**
+
+**194. 1,5-Hydrogen Abstraction- Alkoxyl Radical**
+*   Common in alkoxyl radicals (RO•).
+*   Forms δ-carbon radical.
+*   Leads to fragmentation or cyclization.
+
+**195. 1,5-Hydrogen Abstraction- Generic**
+*   Favored 6-membered transition state.
+*   Transfers hydrogen over 5 atoms.
+*   Forms a more stable radical.
+
+**196. Acyloin Reaction to Form 1,2-Diketones**
+*   Not a radical reaction; reductive coupling of esters.
+*   Uses Na, forms α-hydroxyketone (acyloin).
+*   *Correction: Acyloin forms α-hydroxyketones, not 1,2-diketones.*
+
+**197. Allylic Bromination**
+*   Radical chain mechanism.
+*   Uses NBS.
+*   Selective for allylic position.
+
+**198. Attack of C=C Double Bond by Radicals**
+*   Radical adds to less substituted carbon.
+*   Forms more stable radical (Markovnikov-like).
+*   Chain propagation step.
+
+**199. B-Scission with SnBu3 Free Radical.**
+*   Tributyltin radical adds to weak bond.
+*   Fragmentation occurs (β-scission).
+*   Generates new radical.
+
+**200. C-C Formation Using SnBu3H and R-Br**
+*   Radical chain reaction.
+*   R• generated from R-Br.
+*   R• adds to alkene, chain carrier is Sn•.
+
+**201. Electrophilic Radicals and Addition of Vinyl Ether**
+*   Radicals with electron-withdrawing groups are electrophilic.
+*   Prefer to add to electron-rich alkenes (vinyl ethers).
+*   Anti-Markovnikov addition.
+
+**202. Functional Group Interconversions- Conversion of Phenol to Benzoquinone**
+*   Oxidation with Fremy's salt or other oxidants.
+*   Radical oxidation pathway.
+*   Converts phenol to quinone.
+
+**203. Functional Group Interconversions- Deamination**
+*   R-NH3+ + NO2- -> R• + N2.
+*   Diazotization followed by radical decomposition.
+*   Replaces NH2 with H.
+
+**204. Functional Group Interconversions- Decarboxylation**
+*   Barton decarboxylation.
+*   RCO2H -> R• via mixed anhydride and radical chain.
+*   Uses N-hydroxy-2-thiopyridone.
+
+**205. Functional Group Interconversions- Dehalogenation**
+*   R-X -> R-H.
+*   Uses radical reductant (Bu3SnH, etc.).
+*   Radical chain mechanism.
+
+**206. Functional Group Interconversions- Deoxygenation of 1º or 2º Alcohols**
+*   Via xanthate esters (Chugaev reaction) or thiocarbonyl derivatives (Barton-McCombie).
+*   Radical chain deoxygenation.
+*   ROH -> RH.
+
+**207. Functional Group Interconversions- Deoxygenation of 3º Hydroxyl Group**
+*   Not common via radicals.
+*   Usually via carbocation pathways (e.g., dehydration).
+*   *Note: Radical deoxygenation typically for 1º/2º.*
+
+**208. Halogenation of Alkanes**
+*   Radical chain reaction.
+*   Initiation: X2 -> 2X•.
+*   Propagation: X• abstracts H, R• reacts with X2.
+
+**209. Hofmann-Loffler-Freytag Reaction**
+*   N-haloamine -> pyrrolidine.
+*   Radical-mediated cyclization.
+*   Intramolecular hydrogen abstraction.
+
+**210. Homolysis of AIBN- Free Radical Generation**
+*   AIBN decomposes thermally.
+*   Forms N2 and two cyanoisopropyl radicals.
+*   Common radical initiator.
+
+**211. Homolysis to Form Ph Radical**
+*   From peroxide or other initiators.
+*   Phenyl radical is very reactive.
+*   Can abstract H or add to bonds.
+
+**212. Hunsdiecker- Formation of Organohalides from Silver Carboxylic Acid Salts**
+*   RCO2Ag + Br2 -> R-Br.
+*   Radical decarboxylative bromination.
+*   Decreases chain length by one carbon.
+
+**213. Kolbe Synthesis to Form Alkanes from Carboxylic Acids**
+*   Electrolysis of carboxylate salts.
+*   RCO2- -> R• (at anode).
+*   R• + R• -> R-R (dimer).
+
+**214. McMurry Reaction- Alkenes from Ketones**
+*   Reductive coupling with low-valent Ti.
+*   Pinacol coupling then deoxygenation.
+*   Forms alkene from two carbonyls.
+
+**215. Pinacol Coupling**
+*   Reductive coupling of carbonyls.
+*   Single electron transfer gives ketyl radicals.
+*   Radical coupling forms 1,2-diol (pinacol).
+
+**216. Preparation from Mercury Hydrides**
+*   R-Hg-R' + NaBH4 -> R• + R'H.
+*   Radical decomposition.
+*   Mercury hydride intermediate.
+
+**217. Radical Co-Polymerisation**
+*   Two different monomers.
+*   Forms copolymer with random sequence.
+*   Radical chain growth mechanism.
+
+**218. Radical Substitution of Br by H**
+*   Uses Bu3SnH.
+*   Radical chain mechanism.
+*   Replaces Br with H.
+
+**219. Rearrangements- 1,5-Exo Cyclisation Formation of Cis Ring Junction**
+*   Radical cyclization onto alkene.
+*   "Exo" mode forms fused ring.
+*   Stereochemistry defines cis junction.
+
+**220. Rearrangements- 5-Exo-Trig Cyclisation**
+*   Favored kinetically (Baldwin's rules).
+*   Rapid ring closure.
+*   Forms 5-membered ring.
+
+**221. Rearrangements- 5-Exo-Trig Cyclisation Followed by Cyclopropylcarbinyl Fragmentation**
+*   Cyclization forms cyclopropylcarbinyl radical.
+*   Rapid ring opening to homoallylic radical.
+*   Ring expansion.
+
+**222. Rearrangements- 6-Endo-Trig Cyclisation Under Thermodynamic Control**
+*   "Endo" mode is sometimes favored.
+*   For thermodynamic control (stable product).
+*   Forms 6-membered ring.
+
+**223. Rearrangements- Beta-Scission**
+*   Fragmentation of radical.
+*   Breaks bond beta to radical center.
+*   Forms alkene and new radical.
+
+**224. Rearrangements- Cyclopropylcarbinyl Rearrangement**
+*   Cyclopropylcarbinyl radical opens.
+*   Forms homoallylic radical.
+*   Very fast rearrangement.
+
+**225. Rearrangements- Homobenzylic Rearrangement (1,2-Phenyl Shift)**
+*   Radical adjacent to phenyl ring.
+*   Phenyl migrates to radical center.
+*   Forms more stable benzylic radical.
+
+**226. Synthesis- Barton Nitrite Ester Reaction**
+*   RONO photolysis.
+*   H abstraction by O radical.
+*   Forms oxime, tautomerizes to nitroso alcohol/aldehyde.
+
+**227. Use of CCl3Br to Form C-C Bonds**
+*   CCl3• radical adds to alkene.
+*   Forms R-CCl3 adduct radical.
+*   Chain transfer gives product.
+
+### **Ketenes**
+
+**228. Dimerisation**
+*   [2+2] cycloaddition of two ketenes.
+*   Forms cyclobutane-1,3-dione.
+*   Head-to-tail dimer.
+
+**229. Preparation During Ester Formation Using Acyl Chloride**
+*   Base (e.g., Et3N) deprotonates α-carbon.
+*   Elimination of HCl from acyl chloride.
+*   Forms ketene, then reacts with R'OH to give ester.
+
+**230. Preparation from Beta-Chloro Acyl Chloride and Zn**
+*   Reductive elimination.
+*   Zn removes Cl2.
+*   Forms ketene.
+
+**231. Preparation from Cyclic Di-Ester**
+*   Not a standard ketene preparation.
+*   *Note: Cyclic diesters undergo other reactions (e.g., Dieckmann).*
+
+**232. Preparation from Wolff-Rearrangement**
+*   α-Diazo ketone -> ketene.
+*   Loss of N2, 1,2-alkyl shift.
+*   Key step in Arndt-Eistert.
+
+**233. Reaction with Nucleophile**
+*   Ketene is highly electrophilic.
+*   Nucleophile attacks C=C (not C=O).
+*   Forms enolate, then tautomerizes.
+
+**234. [2+2] Cycloadditions (to Ketone/Alkene)**
+*   Ketene acts as 2π component.
+*   With aldehyde/ketone: forms β-lactone.
+*   With alkene: forms cyclobutane.
+
+**235. [2,2] Cycloaddition- Antarafacial, Suprafacial Molecular Overlap**
+*   Pericyclic [2+2] of ketenes is allowed.
+*   Ketene reacts suprafacial/antarafacial.
+*   Concerted stereospecific cycloaddition.
+
+### **Materials Chemistry & Polymers**
+
+**236. Metathesis to Form Polymer**
+*   Acyclic Diene Metathesis (ADMET).
+*   Olefin metathesis polymerization.
+*   Forms polymers with double bonds.
+
+**237. Ring-Opening-Metathesis-Polymerisation (ROMP)**
+*   Strain-driven polymerization.
+*   Norbornene, cyclooctene common monomers.
+*   Ru or Mo catalysts.
+
+**238. Dyes- Chemiluminescence**
+*   Light emission from chemical reaction.
+*   Luminol is a classic example.
+*   Involves peroxide oxidation to excited state.
+
+**239. Dyes- Phenolphthalein as a pH Indicator**
+*   Colorless in acid, pink in base.
+*   Lactone ring opens in base.
+*   Extended conjugation causes color.
+
+**240. Dyes- Photoinduced Electron Transfer**
+*   Fluorophore's emission is quenched.
+*   Electron transfer to/from quencher.
+*   Turns off fluorescence.
+
+**241. Dyes- Photoinduced Electron Transfer- Ion Detector**
+*   PET-based sensor.
+*   Ion binding prevents PET.
+*   "Turns on" fluorescence.
+
+**242. Dyes- Photoinduced Electron Transfer- pH Indicator**
+*   PET sensor for H+.
+*   Protonation/deprotonation controls PET.
+*   Fluorescence changes with pH.
+
+**243. Dyes- Reactive Binding to Fibre**
+*   Covalent bond formation with fabric (e.g., cotton).
+*   Dye contains reactive group (e.g., dichlorotriazine).
+*   Wash-fast colors.
+
+**244. Dyes- Synthesis of Azo Dyes**
+*   Diazo coupling reaction.
+*   Diazonium salt + electron-rich arene.
+*   Forms -N=N- (azo) linkage.
+
+**245. Dyes- Synthesis of Cyanines**
+*   Two nitrogen heterocycles linked by methine chain.
+*   Used as sensitizing dyes.
+*   Strong absorption in visible/NIR.
+
+**246. Organic Conductors- Polyacetylene- Durham Synthesis**
+*   Polymerization of acetylene.
+*   Metathesis catalyst.
+*   Forms conjugated polymer.
+
+**247. Organic Conductors- Polyacetylene- Ziegler-Natta Synthesis**
+*   Ti/Al catalyst (Ziegler-Natta).
+*   Polymerization of acetylene.
+*   Shirakawa method; Nobel Prize.
+
+**248. Organic Conductors- Polyparaphenylene- Preparation from Diels-Alder Route**
+*   Cyclopentadienone + alkyne Diels-Alder.
+*   Retro-Diels-Alder of CO gives PPP precursor.
+*   Thermal aromatization.
+
+**249. Organic Conductors- Polyparaphenylene- Preparation from Oxidation of Benzene**
+*   Oxidative coupling with CuCl2/AlCl3.
+*   Kovacic method.
+*   Direct polymerization of benzene.
+
+**250. Organic Conductors- Polyparaphenylene- Preparation of PPP Planar Ladder**
+*   Fused polycyclic aromatic polymers.
+*   Higher conductivity.
+*   More rigid, planar structure.
+
+**251. Organic Conductors- Polyparaphenylene- Preparation via Modified ICI Route**
+*   Nickel-catalyzed coupling of di-Grignards.
+*   Yamamoto method.
+*   Coupling of dihaloarenes.
+
+**252. Polymers- Chain Growth Polymerisation- Anionic Ring Opening**
+*   Living polymerization.
+*   Initiated by strong nucleophile.
+*   Epoxides, lactams, lactones.
+
+**253. Polymers- Living Polymerisation- Anionic**
+*   No termination step.
+*   Narrow molecular weight distribution.
+*   Styrene, dienes.
+
+**254. Polymers- Living Polymerisation- Atom Transfer Radical Polymerisation (ATRP)**
+*   Radical polymerization with control.
+*   Halogen atom transfer with Cu catalyst.
+*   Low polydispersity.
+
+**255. Polymers- Living Polymerisation- Radical**
+*   Reversible termination or chain transfer.
+*   Nitroxide-mediated polymerization (NMP).
+*   Controlled molecular weight.
+
+**256. Polymers- Living Polymerisation- Ring Opening Metathesis (ROMP)**
+*   Living polymerization using metathesis catalysts.
+*   Strain-driven ring opening.
+*   Controlled molecular weight.
+
+**257. Polymers- Step Growth Polymerisation- PET**
+*   Polyethylene terephthalate.
+*   Diacid (or ester) + diol condensation.
+*   Common polyester.
+
+### **Nitrenes**
+
+**258. 1,2-Shift Rearrangement**
+*   Similar to carbene rearrangement.
+*   Migratory group moves with electrons to electron-deficient nitrogen.
+*   Forms imines or amines.
+
+**259. Addition to Alkenes**
+*   Forms aziridines.
+*   Concerted (singlet) or stepwise (triplet).
+*   Stereospecific for singlet nitrene.
+
+**260. Addition to C-H Bonds (Insertion)**
+*   Nitrene inserts into C-H bond.
+*   Forms amine.
+*   Concerted process for singlet nitrene.
+
+**261. Hoffman Rearrangement to Form Amine from Amide**
+*   RCONH2 + Br2, NaOH -> RNH2.
+*   Nitrene intermediate (or equivalent).
+*   Loss of CO2, migration of R group.
+
+**262. Preparation by Oxidation of R-NH2**
+*   With Pb(OAc)4 or other oxidants.
+*   Forms nitrene.
+*   Often leads to insertion products.
+
+**263. Preparation by Reduction of R-NO2**
+*   Not a common nitrene precursor.
+*   *Note: Reduction of nitro gives amine, not nitrene.*
+
+**264. Preparation from Alpha-Elimination**
+*   e.g., Base-induced elimination from sulfonamides.
+*   OMs-NHR -> Nitrene + MsOH.
+*   Less common method.
+
+**265. Preparation from Azides**
+*   Thermal or photochemical decomposition.
+*   RN3 -> R-N: + N2.
+*   Most common nitrene generation method.
+
+**266. Preparation from Organohalides**
+*   Not a direct route to nitrenes.
+*   *Note: Organohalides are precursors for amines, not nitrenes.*
+
+**267. Rearrangement Concerted with Formation**
+*   Curtius, Hofmann, Lossen rearrangements.
+*   Migration occurs as leaving group departs.
+*   No free nitrene intermediate.
+
+### **Nucleophilic Substitution & Addition**
+
+**268. Acetal Formation from Hemiacetal**
+*   Acid-catalyzed.
+*   Hemiacetal + ROH -> acetal + H2O.
+*   Nucleophilic substitution at carbonyl carbon.
+
+**269. Acyl Chlorides from PCl5**
+*   RCOOH + PCl5 -> RCOCl + POCl3 + HCl.
+*   OH replaced by Cl.
+*   Useful for acid chlorides.
+
+**270. Acyl Chlorides from SOCl2**
+*   RCOOH + SOCl2 -> RCOCl + SO2 + HCl.
+*   Common method for acid chlorides.
+*   Byproducts are gases.
+
+**271. Amide Hydrolysis (Acid Catalyst)**
+*   Acid-catalyzed nucleophilic addition.
+*   H3O+ protonates carbonyl O, water attacks.
+*   Reversible reaction.
+
+**272. Amide Hydrolysis (Base Catalyst)**
+*   Base-catalyzed nucleophilic addition.
+*   OH- attacks carbonyl carbon.
+*   Irreversible (due to deprotonation of NH2).
+
+**273. Cyclic Acetal Formation**
+*   Protects aldehydes/ketones.
+*   Diol + carbonyl, acid catalyst.
+*   Forms 5- or 6-membered cyclic acetal.
+
+**274. Decomposition of Hemiacetal (Acid)**
+*   Reverse of hemiacetal formation.
+*   Acid-catalyzed.
+*   Regenerates carbonyl and alcohol.
+
+**275. Decomposition of Hemiacetal (Base)**
+*   Hemiacetal is stable in base.
+*   *Note: Not typically decomposed by base.*
+
+**276. Enamine Formation**
+*   Secondary amine + aldehyde/ketone.
+*   Acid-catalyzed, dehydration.
+*   Forms C=C-NR2.
+
+**277. Ester Hydrolysis (Acid Catalyst)**
+*   Acid-catalyzed nucleophilic acyl substitution.
+*   Reversible reaction.
+*   H3O+ protonates carbonyl O.
+
+**278. Ester Hydrolysis (Base Catalyst)**
+*   Saponification.
+*   Irreversible nucleophilic acyl substitution.
+*   Forms carboxylate salt + alcohol.
+
+**279. Esterification**
+*   Acid + alcohol, acid catalyst.
+*   Nucleophilic acyl substitution.
+*   Reversible reaction.
+
+**280. Imine Decomposition**
+*   Hydrolysis of imine.
+*   Acid-catalyzed.
+*   Regenerates carbonyl and amine.
+
+**281. Imine Formation**
+*   Primary amine + carbonyl.
+*   Acid-catalyzed, dehydration.
+*   Forms C=N-R.
+
+**282. Nitrile Hydrolysis**
+*   To amide (partial) or carboxylic acid (full).
+*   Acid or base catalyzed.
+*   Nucleophilic addition of water.
+
+**283. Orthoester Hydrolysis**
+*   Hydrolyzes to ester.
+*   Acid-catalyzed.
+*   Stable to base.
+
+**284. Oxime Formation**
+*   NH2OH + carbonyl.
+*   Forms C=N-OH.
+*   Nucleophilic addition then dehydration.
+
+**285. Reduction of Amides to Amines**
+*   LiAlH4 reduction.
+*   C=O -> CH2.
+*   Forms amine.
+
+**286. Reductive Amination to Form Amines from Imines**
+*   Imine or enamine reduction.
+*   Uses NaBH3CN or H2/Pd.
+*   Forms amine.
+
+**287. Strecker Synthesis (Amino Acid Synthesis)**
+*   Aldehyde + NH3 + HCN -> α-aminonitrile.
+*   Hydrolysis -> α-amino acid.
+*   Nucleophilic addition to imine.
+
+**288. Tertiary Amide Hydrolysis**
+*   Very difficult.
+*   Requires harsh conditions (strong acid/base, heat).
+*   Resistant to hydrolysis.
+
+**289. Transesterification**
+*   Ester + alcohol, acid or base catalyst.
+*   Exchanges alkoxy group.
+*   Nucleophilic acyl substitution.
+
+**290. Wittig Reaction**
+*   Phosphonium ylid + carbonyl.
+*   Forms alkene + Ph3P=O.
+*   C=O -> C=C.
+
+**291. Nucleophilic Addition Bisulphite Addition (For Recrystallisation)**
+*   NaHSO3 adds to aldehydes/some ketones.
+*   Forms crystalline bisulfite adduct.
+*   Purification method.
+
+**292. Nucleophilic Addition Bisulphite Hydrolysis**
+*   Bisulfite adduct + base or acid.
+*   Regenerates carbonyl compound.
+*   Reverse of addition.
+
+**293. Nucleophilic Addition of Cyanide Ion to Carbonyl Group**
+*   Forms cyanohydrin.
+*   Reversible reaction.
+*   Base catalyzed.
+
+**294. Nucleophilic Addition of Hydride Ion to Carbonyl Group**
+*   Reduction to alcohol.
+*   From NaBH4, LiAlH4.
+*   Irreversible.
+
+**295. Nucleophilic Addition of Organometallic to Carbonyl Group**
+*   Forms alcohol after workup.
+*   Grignard, organolithium reagents.
+*   Irreversible.
+
+**296. Nucleophilic Addition- Cyclic Hemiacetal Formation**
+*   Intramolecular reaction.
+*   Hydroxyaldehyde -> lactol.
+*   Common in sugar chemistry.
+
+**297. Nucleophilic Substitution- Aldehydes to Carboxylic Acids and Alcohols- Cannizzaro Reaction**
+*   Aldehyde with no α-H, strong base.
+*   Hydride transfer.
+*   Disproportionation to acid and alcohol.
+
+**298. Nucleophilic Substitution- Benzoin Condensation- Cyanide with Aromatic Aldehydes**
+*   CN- catalyzes umpolung.
+*   Aromatic aldehyde -> α-hydroxyketone (benzoin).
+*   Breslow mechanism.
+
+**299. Nucleophilic Substitution- Ketones to Alkanes- Wolff-Kishner Reaction**
+*   Hydrazone -> alkane.
+*   Strong base, heat.
+*   Loss of N2.
+
+### **Organoboranes**
+
+**300. Carbonylation**
+*   R3B + CO -> R3C-B=O intermediate.
+*   Oxidation gives alcohol (R3COH).
+*   One-carbon homologation.
+
+**301. Conversion to Alcohol**
+*   Hydroboration-oxidation.
+*   R2B-H -> R-B -> R-OH (via H2O2/NaOH).
+*   Anti-Markovnikov hydration.
+
+**302. Conversion to Amines**
+*   Hydroboration-amination.
+*   R2B-H -> R-B -> R-NH2 (via chloramine or hydroxylamine-O-sulfonic acid).
+
+**303. Conversion to Hydrogen**
+*   Protonolysis.
+*   R3B + R'COOH -> RH + (R')2BOCOR.
+*   Replaces B with H.
+
+**304. Conversion to Organohalide**
+*   R3B + X2 -> R-X.
+*   Or R3B + NXS (X = Br, I).
+*   Replaces B with halogen.
+
+**305. Formation of Dialkoxyallylboranes**
+*   From allylic boronic esters.
+*   Used in allylboration reactions.
+*   Chiral versions exist.
+
+**306. Formation of Z-Alkene from Alkyne (R2BH, then NaOH and I2)**
+*   Anti addition of boron and H.
+*   Iodination with inversion gives Z-alkene.
+*   Stereospecific synthesis.
+
+**307. Preparation from Alkenes**
+*   Hydroboration.
+*   BH3 adds to C=C.
+*   Anti-Markovnikov, syn addition.
+
+**308. Reaction of Allyl-Borane with Aldehyde**
+*   Allylboration.
+*   Transfers allyl group to carbonyl.
+*   Forms homoallylic alcohol.
+
+**309. Reaction with Alpha-Haloesters (Darzens Style Reaction)**
+*   Not a standard organoborane reaction.
+*   *Note: Darzens is for epoxides from α-haloesters and carbonyls.*
+
+### **Organohalides**
+
+**310. As Alkylating Agents for Carbonyl Compounds**
+*   Enolate alkylation.
+*   SN2 reaction.
+*   Forms C-C bond α to carbonyl.
+
+**311. Formation of Alcohols**
+*   R-X -> R-OH.
+*   SN2 with OH- or H2O.
+*   Or via substitution of tosylate.
+
+**312. Formation of RNC**
+*   R-X + CN- -> R-CN (nitrile).
+*   SN2 reaction.
+*   Isonitrile is a possible byproduct.
+
+**313. Preparation from ROH and HX**
+*   ROH + HX -> R-X.
+*   SN1 for 3º, SN2 for 1º.
+*   Acid-catalyzed.
+
+**314. Preparation from ROH and PBr3**
+*   ROH + PBr3 -> R-Br.
+*   SN2 mechanism.
+*   Good for 1º and 2º alcohols.
+
+**315. Preparation from SOCl2**
+*   ROH + SOCl2 -> R-Cl.
+*   With pyridine, gives inversion (SN2).
+*   Without pyridine, can give retention (via SOCl2 complex).
+
+**316. Preparation from Tosylate and Alcohol**
+*   ROH -> R-OTs.
+*   R-OTs is a good leaving group.
+*   Can then undergo SN2/SN1.
+
+**317. Reaction with O2 to Form Alcohols**
+*   Not a standard reaction.
+*   *Note: O2 is not a nucleophile for SN2.*
+
+**318. Wagner-Meerwein Rearrangement.**
+*   Carbocation rearrangement.
+*   Alkyl group migrates in R-X ionization.
+*   Forms more stable carbocation.
+
+### **Organometallics Option**
+
+**319. Arene Chromium Tricarbonyl Complexes- Aryl Anion as Nucleophile**
+*   Complex makes arene electron-rich.
+*   Can be deprotonated to form aryl anion.
+*   Anion is nucleophilic.
+
+**320. Arene Chromium Tricarbonyl Complexes- Aryl Anion from Removal of TMS Group**
+*   TMS group as a proton surrogate.
+*   F- removes TMS, generating aryl anion.
+*   Anion reacts with electrophiles.
+
+**321. Arene Chromium Tricarbonyl Complexes- Benzylic Anion as Nucleophile**
+*   Benzylic protons are acidic.
+*   Base deprotonates, forms stabilized anion.
+*   Anion is nucleophilic.
+
+**322. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Addition**
+*   Complex activates ring for nucleophilic attack.
+*   Nucleophile adds to arene ring.
+*   Forms anionic cyclohexadienyl complex.
+
+**323. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Addition- Formation of Benzaldehyde**
+*   Nucleophile adds, then oxidation.
+*   Can introduce formyl group.
+*   Synthetic route to benzaldehydes.
+
+**324. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Addition- Indol**
+*   Nucleophilic addition with N-containing nucleophiles.
+*   Can be used to construct heterocycles.
+*   Intramolecular cyclizations possible.
+
+**325. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Addition- With Methoxy Substituent**
+*   Methoxy group directs nucleophile ortho.
+*   Stabilizes the anionic intermediate.
+*   Regioselective substitution.
+
+**326. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Addition- With Methoxy Substituent- Intramolecular**
+*   Tethered nucleophile attacks complexed ring.
+*   Forms fused ring systems.
+*   High stereocontrol.
+
+**327. Arene Chromium Tricarbonyl Complexes- Nucleophilic Aromatic Substitution**
+*   Activated complex undergoes SNAr.
+*   Leaving group (e.g., Cl, F) is displaced.
+*   Much faster than uncomplexed arene.
+
+**328. Arene Chromium Tricarbonyl Complexes- Preparation**
+*   Direct reaction of arene with Cr(CO)6.
+*   Heat, or photolysis.
+*   Ligand exchange.
+
+**329. Arene Chromium Tricarbonyl Complexes- Reduction of Attached Carbonyl- Stereoselectivity**
+*   Hydride delivery from *exo* face.
+*   Controlled by the Cr(CO)3 group.
+*   High diastereoselectivity.
+
+**330. Arene Chromium Tricarbonyl Complexes- SN1 via Carbonium Ion**
+*   Benzylic leaving groups ionize easily.
+*   Cr(CO)3 stabilizes the positive charge.
+*   Forms "carbonium ion" (non-classical).
+
+**331. Arene Chromium Tricarbonyl Complexes- Stereochemistry of Nucleophilic Substitution of Alpha Leaving Group**
+*   Nucleophile attacks *anti* to Cr(CO)3 group.
+*   The metal blocks one face.
+*   Predictable stereochemistry.
+
+**332. Iron Chemistry- η2 Alkene Complexes- Conversion of Epoxides to Alkenes**
+*   Epoxide complexes to Fe(CO)4.
+*   Rearrangement to carbonyl compound.
+*   Not a direct epoxide -> alkene.
+
+**333. Iron Chemistry- η2 Alkene Complexes- Synthesis**
+*   Fe2(CO)9 + alkene -> Fe(CO)4(alkene).
+*   Ligand substitution.
+*   Stabilizes strained alkenes.
+
+**334. Iron Chemistry- η2 Alkene Complexes- Synthesis of β-Lactams**
+*   Complexation of azetinone.
+*   Stabilizes the β-lactam ring.
+*   Allows further functionalization.
+
+**335. Iron Chemistry- η2 Alkene Complexes- Synthesis of Four Membered Amide Rings**
+*   Complexation of cyclobutenone or β-lactam.
+*   Iron stabilizes small ring system.
+*   Enables synthesis/manipulation.
+
+**336. Iron Chemistry- η4 Diene Complexes- Decomplexation**
+*   Oxidation with Ce(IV) or I2.
+*   Removes Fe(CO)3 group.
+*   Regenerates the free diene.
+
+**337. Iron Chemistry- η4 Diene Complexes- Synthesis**
+*   Fe2(CO)9 + diene -> Fe(CO)3(diene).
+*   Butadiene complex is common.
+*   Stable complexes.
+
+**338. Iron Chemistry- η5 Dienyl Complexes- Nucleophilic Attack**
+*   Cationic dienyl-Fe(CO)3+ complex.
+*   Nucleophile attacks terminus of dienyl.
+*   Forms neutral diene complex.
+
+**339. Iron Chemistry- η5 Dienyl Complexes- Synthesis**
+*   Oxidation of diene complex.
+*   Or from allylic halides + Fe(CO)3.
+*   Forms cationic complex.
+
+**340. Iron Chemistry- Fp- Reduction of Fp2 to Fp-**
+*   Fp2 = [CpFe(CO)2]2.
+*   Reduction cleaves Fe-Fe bond.
+*   Forms CpFe(CO)2- (Fp-).
+
+**341. Iron Chemistry- Fp- Decomplexation of Fp Alkyls to Form Carbonyl Compounds**
+*   Fp-alkyl + I2 -> R-I + FpI.
+*   Or Fp-alkyl + O2 -> carbonyl compounds.
+*   Demetalation.
+
+**342. Iron Chemistry- Fp- Synthesis of Fp2**
+*   CpFe(CO)2I + CO -> CpFe(CO)3I, then heat -> [CpFe(CO)2]2.
+*   Or from Fe(CO)5 + cyclopentadiene.
+
+### **Organometallics (General)**
+
+**343. Basic Activity**
+*   C-M bond is polar.
+*   Carbon is nucleophilic.
+*   Reacts with electrophiles.
+
+**344. Carboxylic Acid Formation (from CO2)**
+*   R-M + CO2 -> R-CO2M.
+*   Acidification -> R-COOH.
+*   Carbonation reaction.
+
+**345. From Deprotonating Alkynes**
+*   Terminal alkyne + strong base (NaNH2, RLi).
+*   Forms acetylide anion.
+*   Good nucleophile.
+
+**346. Grignard Reagent Formation (Oxidative Insertion)**
+*   R-X + Mg -> R-MgX.
+*   Radical mechanism possible for some R.
+*   In ether solvent.
+
+**347. Halogen Metal Exchange**
+*   R-Li + R'-X -> R-X + R'-Li.
+*   Fast equilibrium.
+*   Forms more stable organolithium.
+
+**348. Organolithiation**
+*   Directed ortho-metalation.
+*   Strong base deprotonates arene ortho to directing group.
+*   Forms aryl lithium.
+
+**349. Ortholithiation**
+*   Directed by heteroatom (O, N).
+*   Forms lithiated arene.
+*   Reacts with electrophiles.
+
+**350. Primary Alcohol Formation from Formaldehyde**
+*   R-MgX + H2C=O -> R-CH2OH.
+*   Nucleophilic addition.
+*   After aqueous workup.
+
+**351. Secondary Alcohol Formation from Aldehydes**
+*   R-MgX + R'CHO -> R2CHOH (after workup).
+*   Nucleophilic addition.
+*   Forms secondary alcohol.
+
+**352. Tertiary Alcohol Formation from Ketones**
+*   R-MgX + R2C=O -> R3COH (after workup).
+*   Nucleophilic addition.
+*   Forms tertiary alcohol.
+
+**353. Transmetallation**
+*   Exchange of metal ligands.
+*   e.g., R2CuLi from 2 RLi + CuI.
+*   Used to form other organometallics.
+
+### **Pericyclic Reactions**
+
+**354. Chelotropic Rearrangements- Bicyclic Compound**
+*   Concerted extrusion of small molecule (e.g., SO2, N2).
+*   In bicyclic systems, stereochemistry is fixed.
+*   Forms new π system.
+
+**355. Chelotropic Rearrangements- Carbene Addition to Alkenes**
+*   Not a chelotropic reaction.
+*   *Note: Carbene addition is a [2+1] cycloaddition.*
+
+**356. Chelotropic Rearrangements- SO2 Addition to Triene**
+*   SO2 acts as a 2π component in [4+1]? *Note: Standard chelotropic is extrusion of SO2 from a sulfolene.*
+
+**357. Cycloadditions- [2+2] Ketene Kinetic Product**
+*   Ketenes are reactive.
+*   Form cyclobutanones with alkenes/aldehydes.
+*   Kinetically controlled.
+
+**358. Cycloadditions- [2+2] Photochemical Cycloaddition**
+*   Photochemically allowed.
+*   Suprafacial-suprafacial.
+*   Stereospecific.
+
+**359. Cycloadditions- [2+2] Photochemical Cycloaddition (Regiochemistry)**
+*   Regiochemistry depends on substituents.
+*   Can be head-to-head or head-to-tail.
+*   Orbital coefficients control regioselectivity.
+
+**360. Cycloadditions- [2+2] Thermochemical Cycloaddition - In Terms of Diels-Alder Followed by Claisen**
+*   Not a direct [2+2].
+*   A multi-step sequence mimicking [2+2].
+*   Ene reaction then [2+2] is another mimic.
+
+**361. Cycloadditions- [2+2] Thermochemical Cycloaddition - Ketene**
+*   Thermally allowed for ketenes.
+*   Ketene reacts suprafacial, alkene suprafacial.
+*   Concerted [π2s + π2a] cycloaddition.
+
+**362. Cycloadditions- [2+2] Thermochemical Cycloaddition - Ketene- Regio and Stereoselectivity**
+*   Ketenes are ambiphilic.
+*   More nucleophilic alkene C attacks ketene C.
+*   Stereochemistry of alkene is retained.
+
+**363. Cycloadditions- [2+2] Thermochemical Cycloaddition - Ketene- Regio and Stereoselectivity in Terms of Orbitals**
+*   LUMO(ketene) - HOMO(alkene) interaction.
+*   Largest coefficients determine regiochemistry.
+*   Suprafacial addition on both components.
+
+**364. Cycloadditions- [4+2] 1,3-Dipoles- Azomethane Ylids**
+*   1,3-dipole.
+*   Cycloaddition with dipolarophile.
+*   Forms 5-membered heterocycle.
+
+**365. Cycloadditions- [4+2] 1,3-Dipoles- Nitrones**
+*   1,3-dipole.
+*   Cycloaddition with alkene.
+*   Forms isoxazolidine.
+
+**366. Cycloadditions- [4+2] 1,3-Dipoles- Ozone**
+*   Ozone is a 1,3-dipole.
+*   Cycloaddition with alkene gives molozonide.
+*   Forms ozonide after rearrangement.
+
+**367. Cycloadditions- [4+2] Alder Ene Reaction**
+*   Not a cycloaddition.
+*   Allylic H transfer to enophile, new C-C bond.
+*   [H1,σ2s + π2s + π2s] pericyclic.
+
+**368. Cycloadditions- [4+2] Cycloaddition- Allyl Anion-Alkene**
+*   Allyl anion is 4π component? *Note: Allyl anion is 4π, but cycloaddition with alkene (2π) is [4+2], thermally allowed.*
+
+**369. Cycloadditions- [4+2] Cycloaddition- Allyl Cation-Diene**
+*   Allyl cation is 2π component.
+*   Diene is 4π component.
+*   [4+2] cycloaddition, allowed.
+
+**370. Cycloadditions- [4+2] Cycloaddition- Oxyallyl-Diene**
+*   Oxyallyl cation is a 4π component.
+*   Cycloaddition with diene is [4+4]? *Note: Oxyallyl is a 4π component, so with diene (4π) it's a [4+4], thermally forbidden. It often reacts as a diradical.*
+
+**371. Cycloadditions- [4+2] Diels-Alder- Diene Dimerisation**
+*   Two dienes react.
+*   One acts as diene, one as dienophile.
+*   Forms a cyclohexene derivative.
+
+**372. Cycloadditions- [4+2] Ene with Carbonyl**
+*   Carbonyl as enophile.
+*   Allylic H transfer to O, new C-C bond.
+*   Forms homoallylic alcohol.
+
+**373. Cycloadditions- [4+2] Singlet Oxygen**
+*   Singlet O2 is a 2π component.
+*   Cycloaddition with diene (4π).
+*   Forms endoperoxide.
+
+**374. Cycloadditions- [4+2]- Endo Effect Described Multicenter H-Bonding with Cyclopropene**
+*   Endo transition state stabilization.
+*   Secondary orbital interactions.
+*   Lowers activation energy.
+
+**375. Cycloadditions- [4+2]- Endo Effect Described Using Charge**
+*   Endo approach aligns dipoles favorably.
+*   Electrostatic stabilization in TS.
+*   Favors endo product.
+
+**376. Cycloadditions- [4+2]- Hetero Diels Alder Reaction**
+*   Heteroatom in diene or dienophile.
+*   Forms heterocyclic ring (e.g., dihydropyran).
+*   Common synthetic method.
+
+**377. Cycloadditions- [4+2]- Intramolecular Diels Alder- Increased Rate**
+*   Entropic advantage.
+*   Pre-organized transition state.
+*   Faster than intermolecular.
+
+**378. Cycloadditions- [6+4] Cycloheptatrienone with Cyclopentadiene**
+*   [6π + 4π] cycloaddition.
+*   Thermally allowed.
+*   Forms a 10-membered ring adduct.
+
+**379. Electrocyclic- Cyclopropyl Hydrolysis**
+*   Not a standard electrocyclic.
+*   *Note: Cyclopropyl hydrolysis is SN2 or SN1.*
+
+**380. Electrocyclic- Fused Bicyclic Cyclopropyl Halide Opening**
+*   Ionization gives cyclopropylcarbinyl cation.
+*   Electrocyclic ring opening to cyclobutyl cation.
+*   Rapid rearrangement.
+
+**381. Electrocyclic- Nazarov Cyclisation- Anionic**
+*   Anionic pentadienyl system.
+*   Electrocyclic ring closure.
+*   Forms cyclopentenyl anion.
+
+**382. Electrocyclic- Nazarov Cyclisation- Cationic**
+*   Pentadienyl cation.
+*   4π electrocyclic ring closure.
+*   Conrotatory, forms cyclopentenyl cation.
+
+**383. Electrocyclic- Ring Closing of Trans-3,4-Dimethylcyclobutene**
+*   4π system, thermal.
+*   Conrotatory ring closure.
+*   Stereochemistry determines product (e.g., trans,trans-diene).
+
+**384. Electrocyclic- Ring Closing of 1,3,5-Pentatriene**
+*   6π system, thermal.
+*   Disrotatory ring closure.
+*   Forms 1,3-cyclohexadiene derivative.
+
+**385. Electrocyclic- Ring Closing of 1,3-Butadiene (Photochemical)**
+*   4π system, photochemical.
+*   Disrotatory ring closure.
+*   Forms cyclobutene.
+
+**386. Electrocyclic- Ring Closing of 1,3-Butadiene (Thermal)**
+*   4π system, thermal.
+*   Conrotatory ring closure.
+*   Forms cyclobutene.
+
+**387. Electrocyclic- Ring Opening of Aziridines**
+*   Not a standard electrocyclic.
+*   *Note: Aziridine opening is usually nucleophilic substitution.*
+
+**388. Electrocyclic- Ring Opening of Cyclopropanones**
+*   Can be considered electrocyclic.
+*   Opens to ketene.
+*   [2+2] cycloreversion.
+
+**389. Electrocyclic- Ring Opening Reaction of Carbene**
+*   Not an electrocyclic reaction.
+*   *Note: Carbenes undergo insertion, addition, rearrangement.*
+
+**390. Ene- Alder-Ene Reaction**
+*   Allylic H transfer.
+*   New C-C bond formation.
+*   Pericyclic [H1,σ2s + π2s + π2s] process.
+
+**391. Ene- Carbonyl in Ene Reaction (Transannular)**
+*   Intramolecular ene reaction.
+*   Carbonyl as enophile.
+*   Forms cyclic homoallylic alcohol.
+
+**392. Ene- Chugaev Reaction**
+*   Xanthate pyrolysis.
+*   Syn elimination via cyclic transition state.
+*   Forms alkene.
+
+**393. Ene- Enol**
+*   Enol as the ene component.
+*   Transfer of OH proton? *Note: Enols are not common enes; typically, it's an allylic system with a transferable H.*
+
+**394. Ene- Metalla-Ene Reaction**
+*   Metal complex participates.
+*   Not a pure pericyclic reaction.
+*   Involves organometallic intermediates.
+
+**395. Ene- Orbital Description**
+*   [H1,σ2s + π2s + π2s].
+*   One component provides H and π, one provides π.
+*   All-suprafacial, thermally allowed.
+
+**396. Ene- Retro-Ene Reaction**
+*   Reverse of the ene reaction.
+*   Requires heat.
+*   Common for allylic systems.
+
+**397. Ene- SeO2 to Hydroxylate in Allylic Position**
+*   Not a pericyclic ene reaction.
+*   Involves [2,3]-sigmatropic rearrangement of perselenoate.
+*   Overall allylic oxidation.
+
+**398. Group Transfer- Aromaticity Driving Force**
+*   Loss of aromaticity provides driving force.
+*   e.g., Bergman cyclization.
+*   Diradical formation.
+
+**399. Group Transfer- Di-Imide and Alkene**
+*   Diimide (H2N2) reduction of alkene.
+*   Concerted pericyclic H transfer.
+*   Syn addition of H2.
+
+**400. Sigmatropic Rearrangements- [1,2] Anionic Alkyl Shift**
+*   Anion accelerated rearrangement.
+*   e.g., [1,2]-Wittig rearrangement.
+*   Concerted or stepwise.
+
+**401. Sigmatropic Rearrangements- [1,2]- Alkyl Shift**
+*   In carbocations (Wagner-Meerwein).
+*   Not pericyclic, involves cationic intermediate.
+*   *Note: True [1,2] sigmatropic shifts are rare; usually ionic.*
+
+**402. Sigmatropic Rearrangements- [1,3] Rearrangement (Thermal)**
+*   2σ electrons, [1,3] shift.
+*   Suprafacial, thermally forbidden for H.
+*   Allowed for alkyl with inversion.
+
+**403. Sigmatropic Rearrangements- [1,3]- Alkyl Shift- Bicyclic**
+*   In rigid bicyclic systems.
+*   Stereochemistry defines feasibility.
+*   Can be observed.
+
+**404. Sigmatropic Rearrangements- [1,4]- Alkyl Shift- Bicyclic Cyclopropyl Cation**
+*   Cyclopropylcarbinyl -> homoallyl.
+*   Can be viewed as [1,4] sigmatropic.
+*   Very fast.
+
+**405. Sigmatropic Rearrangements- [1,5] Sigmatropic Rearrangement- Stereoselectivity**
+*   H shift is suprafacial.
+*   Stereochemistry at migrating group is retained.
+*   Woodward-Hoffmann rules.
+
+**406. Sigmatropic Rearrangements- [1,5]-Hydride Alkyl Shift in Spiropentadiene**
+*   System seeks to aromatize.
+*   [1,5]-shift occurs readily.
+*   Forms indene.
+
+**407. Sigmatropic Rearrangements- [1,5]-Hydride Shift in Substituted Cyclopentadiene**
+*   Rapid equilibrium.
+*   H moves around the ring.
+*   Degenerate rearrangement.
+
+**408. Sigmatropic Rearrangements- [2,3]- Alkyl Shift- Sommelet-Hauser Rearrangement**
+*   [2,3]-sigmatropic of ylids.
+*   Ammonium ylid -> ortho-substituted benzylamine.
+*   Concerted pericyclic.
+
+**409. Sigmatropic Rearrangements- [2,3]- Alkyl Shift- Wittig Rearrangement**
+*   Ether -> alcohol.
+*   Concerted [2,3]-shift.
+*   Allylic ethers give high stereoselectivity.
+
+**410. Sigmatropic Rearrangements- [2,3]- Orbitals**
+*   Suprafacial on both components.
+*    [π2s + σ2s] system.
+*   Thermally allowed.
+
+**411. Sigmatropic Rearrangements- [2,3]- Rearrangement- Allylic Ether from Hg(OAc)2, Allylic Alcohol and Masked Aldehyde**
+*   Not a direct [2,3].
+*   Mercuration then demercuration can give rearranged products.
+
+**412. Sigmatropic Rearrangements- [3,3]- Anionic Oxy-Cope Rearrangement**
+*   Cope rearrangement of anionic 1,5-diene.
+*   Deprotonation of OH accelerates rate dramatically.
+*   Forms enolate.
+
+**413. Sigmatropic Rearrangements- [3,3]- Carroll Rearrangement**
+*   [3,3] of β-keto allyl ester.
+*   Rearranges to γ,δ-unsaturated ketone.
+*   Claisen variant.
+
+**414. Sigmatropic Rearrangements- [3,3]- Chair Transition States**
+*   Lowest energy geometry.
+*   Stereochemistry defines product.
+*   Diquatorial substitution favored.
+
+**415. Sigmatropic Rearrangements- [3,3]- Claisen**
+*   Allyl vinyl ether -> γ,δ-unsaturated carbonyl.
+*   Concerted [3,3]-shift.
+*   Chair-like TS.
+
+**416. Sigmatropic Rearrangements- [3,3]- Claisen with Aromatic System**
+*   Ortho-Claisen rearrangement.
+*   Allyl aryl ether -> C-allylated phenol.
+*   Key for C-C bond formation.
+
+**417. Sigmatropic Rearrangements- [3,3]- Claisen-Ireland Rearrangement**
+*   Silyl ketene acetal from ester enolate.
+*   [3,3]-sigmatropic rearrangement upon heat.
+*   Forms γ,δ-unsaturated acid after workup.
+
+**418. Sigmatropic Rearrangements- [3,3]- Cope Reaction**
+*   1,5-diene -> 1,5-diene.
+*   Concerted [3,3]-shift.
+*   Chair or boat TS.
+
+**419. Sigmatropic Rearrangements- [3,3]- Demonstration of Woodward-Hoffmann Rules**
+*   Suprafacial/suprafacial.
+*   Aromatic transition state (6 electrons).
+*   Thermally allowed.
+
+**420. Sigmatropic Rearrangements- [3,3]- Johnson Orthoester-Claisen**
+*   Allylic alcohol + orthoester.
+*   Forms ester after [3,3] and hydrolysis.
+*   Versatile method.
+
+**421. Sigmatropic Rearrangements- [3,3]- Meerwein-Eschenmoser Claisen**
+*   Amide acetal version.
+*   Allylic alcohol + N,N-dimethylacetamide dimethyl acetal.
+*   Forms γ,δ-unsaturated N,N-dimethylamide.
+
+**422. Sigmatropic Rearrangements- [3,3]- Via Boat Transition State**
+*   Higher energy than chair.
+*   Forced by geometry (e.g., in rings).
+*   Different stereochemical outcome.
+
+### **Phosphorous Chemistry**
+
+**423. Alkynes from Acyloin Reaction**
+*   Not a phosphorus reaction.
+*   *Note: Acyloin is reductive coupling of esters with Na.*
+
+**424. Barton Alkene Synthesis**
+*   Not a phosphorus reaction.
+*   *Note: Barton vinyl iodide decomposition.*
+
+**425. Deoxygenation of Ozonolysis Product**
+*   Not standard with P.
+*   *Note: Ozonolysis products are carbonyls; deoxygenation not typical.*
+
+**426. Epoxide to Form Trans Ring Alkene (Cyclo-octene)**
+*   Not a standard P reaction.
+*   *Note: Epoxide -> alkene via reducing agents or P-based (e.g., with PPh3?).*
+
+**427. Horner-Wadsworth-Emmons Reaction**
+*   Phosphonate-stabilized anion + aldehyde/ketone.
+*   Forms E-alkene predominantly.
+*   Irreversible, produces water-soluble phosphate.
+
+**428. Hydrolysis of Phosphonium Salts to Form Phosphine Oxides**
+*   Not a standard hydrolysis.
+*   *Note: Phosphonium salts are for Wittig; hydrolysis gives R3P=O and hydrocarbon under certain conditions.*
+
+**429. Perkow Reaction**
+*   α-Halo ketone + trialkyl phosphite.
+*   Forms enol phosphate (vinyl phosphate).
+*   Not a Wittig pathway.
+
+**430. Schlosser Modification of Wittig Reaction to Give E-Alkene**
+*   Uses non-stabilized ylid and salt.
+*   Li salt controls betaine geometry.
+*   Leads to E-alkene.
+
+**431. Sulphur Epoxide Analogue Opening**
+*   Not a phosphorus reaction.
+*   *Note: Thiiranes (sulfur epoxides) open with nucleophiles.*
+
+**432. Wittig Reaction to Form Alkyne**
+*   Not a standard Wittig.
+*   *Note: To form alkyne, other methods (e.g., Fritsch-Buttenberg-Wiechell rearrangement).*
+
+**433. Wittig with Ester**
+*   Stabilized ylid (with CO2R).
+*   Forms E-alkene predominantly.
+*   Slower reaction.
+
+**434. Wittig- Intramolecular**
+*   Forms cyclic alkenes.
+*   Entropically favored.
+*   Used for ring synthesis.
+
+**435. [2,3]-Sigmatropic Rearrangement to Form P-C Bond**
+*   e.g., Wittig rearrangement.
+*   [2,3]-shift of carbanion.
+*   Forms α-hydroxy phosphonate.
+
+**436. Phosphorus- Arbuzov Reaction**
+*   R-X + P(OR')3 -> R-PO(OR')2 + R'X.
+*   SN2 then alkylation.
+*   Forms phosphonate.
+
+**437. Phosphorus- Mitsunobu Reaction- Activation of Alcohol**
+*   DEAD, PPh3.
+*   Converts ROH into leaving group.
+*   SN2 with nucleophile (inversion).
+
+**438. Phosphorus- Tandem Staudinger-Wittig**
+*   Azide + PPh3 gives iminophosphorane (Staudinger).
+*   Iminophosphorane reacts with carbonyl (aza-Wittig).
+*   Forms imine.
+
+**439. Phosphorus- Wittig Reaction (Kinetic Control)**
+*   Non-stabilized ylids give Z-alkene kinetically.
+*   Betaine formation is reversible.
+*   Oxaphosphetane collapse is irreversible.
+
+### **Rearrangements**
+
+**440. Arndt-Eistert**
+*   Homologation of carboxylic acids.
+*   RCOCl -> RCOCHN2 -> [Wolff] -> RCH2CO2H.
+*   Ketene intermediate.
+
+**441. Baeyer-Villiger**
+*   Ketone -> ester.
+*   Peracid inserts O.
+*   Migratory aptitude: 3º alkyl > 2º alkyl > aryl > 1º alkyl > methyl.
+
+**442. Baeyer-Villiger (Effects of Stereochemistry)**
+*   Retention of configuration at migrating carbon.
+*   Stereospecific migration.
+*   The O inserts with retention.
+
+**443. Beckmann**
+*   Oxime -> amide.
+*   Acid-catalyzed rearrangement.
+*   Anti-periplanar migration.
+
+**444. Benzylic Acid**
+*   α-Diketone (benzil) -> α-hydroxyacid.
+*   Base-catalyzed rearrangement.
+*   Aryl migration.
+
+**445. Dienone-Phenol**
+*   Cross-conjugated cyclohexadienone -> phenol.
+*   Acid-catalyzed.
+*   Alkyl group migration.
+
+**446. Favorskii Rearrangement (Carbanion)**
+*   α-Halo ketone -> carboxylic acid.
+*   Base-induced, cyclopropanone intermediate.
+*   Most substituted group migrates.
+
+**447. Stevens Rearrangement**
+*   Ammonium ylid -> α-amine.
+*   [1,2]-shift of group from N to adjacent carbon.
+*   Can be radical or ionic.
+
+**448. Addition of DBr to Bicyclic Alkene**
+*   Electrophilic addition.
+*   Can lead to Wagner-Meerwein rearrangement.
+*   Forms rearranged alkyl bromide.
+
+**449. Amines from Acyl Chlorides- Curtius Rearrangement**
+*   Acyl azide -> isocyanate.
+*   Loss of N2, alkyl migration.
+*   Hydrolysis gives amine.
+
+**450. Beckmann Fragmentation (of Oxime)**
+*   Under forcing conditions.
+*   C-C bond cleavage instead of migration.
+*   Forms nitrile and carbocation.
+
+**451. Benzidine Rearrangement- (Hydrazobenzene to Benzidine)**
+*   [5,5] or [3,3] sigmatropic pathway.
+*   Acid-catalyzed.
+*   Forms 4,4'-diaminobiphenyl.
+
+**452. Bicyclic Epoxide to Aldehyde**
+*   Acid-catalyzed epoxide opening.
+*   Wagner-Meerwein rearrangement.
+*   Ring expansion/cleavage to aldehyde.
+
+**453. Eschenmoser Fragmentation**
+*   Epoxy ketone or α,β-epoxy hydrazone.
+*   Base-induced cleavage.
+*   Forms alkyne and carbonyl.
+
+**454. Methyl Shifts in Terpenes- Nametkin Rearrangement**
+*   Wagner-Meerwein in camphor systems.
+*   Methyl group migration.
+*   Driven by carbocation stability.
+
+**455. Multiple Wagner-Meerwein Shift**
+*   Sequential 1,2-shifts.
+*   Common in polycyclic systems (e.g., steroids).
+*   Forms the most stable carbocation.
+
+**456. Neber Rearrangement (Beckmann in the Presence of Base to Form Amine)**
+*   Oxime sulfonate -> α-aminoketone.
+*   Base-induced, azirine intermediate.
+*   Different migration than Beckmann.
+
+**457. Payne Rearrangement Hydroxy Group Alpha to Epoxide**
+*   Epoxide migration.
+*   Base-catalyzed.
+*   Intramolecular SN2.
+
+**458. Pinacol**
+*   1,2-diol -> carbonyl.
+*   Acid-catalyzed.
+*   Migratory aptitude: aryl > H > alkyl.
+
+**459. Pinacol with Epoxide**
+*   Similar to pinacol.
+*   Epoxide opens to carbocation.
+*   Migration occurs.
+
+**460. Ramberg-Bäcklund Rearrangement**
+*   α-Halo sulfone -> alkene.
+*   Base-induced, episulfone intermediate.
+*   Forms alkene.
+
+**461. Ring Expansion**
+*   e.g., Cyclobutanone -> cyclopentanone.
+*   Via carbocation or nucleophile.
+*   Relieves ring strain.
+
+**462. Schmidt Reaction (HN3, Ketone and Acid)**
+*   Ketone + HN3 -> amide or amine.
+*   Similar to Baeyer-Villiger/Beckmann.
+*   Alkyl migration with loss of N2.
+
+**463. Semipinacol Rearrangement**
+*   Variant of pinacol.
+*   α-Hydroxy carbocation -> carbonyl.
+*   Migration occurs.
+
+**464. Shapiro Reaction**
+*   Tosylhydrazone -> alkene.
+*   Base-induced, vinyllithium intermediate.
+*   Forms less substituted alkene.
+
+**465. t-Butyl Group Next to Electrophilic Centre**
+*   Prone to 1,2-alkyl shifts.
+*   Forms neopentyl-like carbocations.
+*   Wagner-Meerwein common.
+
+**466. Wagner-Meerwein**
+*   1,2-alkyl or hydride shift.
+*   In carbocations.
+*   Forms more stable carbocation.
+
+**467. Wittig Rearrangement- Ether to Alcohol**
+*   Ether -> α-oxy carbanion.
+*   [1,2] or [2,3] sigmatropic shift.
+*   Forms alcohol.
+
+### **Redox**
+
+**468. Oxidation- Alcohol to Ketone Using CrO3**
+*   Jones oxidation.
+*   Uses CrO3 in H2SO4, acetone.
+*   Stops at ketone for 2º alcohols.
+
+**469. Oxidation- Alcohol to Aldehyde (DCC)- Pfitzner-Moffatt Oxidation**
+*   DMSO, DCC.
+*   Mild oxidation.
+*   For 1º alcohols to aldehydes.
+
+**470. Oxidation- Alcohol to Carbonyl- Bromine Water**
+*   Not common for general alcohols.
+*   *Note: Bromine water oxidizes aldehydes to acids.*
+
+**471. Oxidation- Alcohol to Carbonyl- Dess-Martin**
+*   Hypervalent iodine reagent (DMP).
+*   Mild, selective for 1º->aldehyde, 2º->ketone.
+*   Neutral conditions.
+
+**472. Oxidation- Alcohol to Carbonyl- Oppenauer**
+*   Alcohol + ketone (e.g., acetone).
+*   Aluminum alkoxide catalyst.
+*   Oxidation via hydride transfer.
+
+**473. Oxidation- Alcohol to Carbonyl- Swern Oxidation**
+*   DMSO, (COCl)2, then base.
+*   Mild, for 1º->aldehyde, 2º->ketone.
+*   Low temperature.
+
+**474. Oxidation- Aldehyde to Carboxylic Acid Using CrO3**
+*   Jones oxidation.
+*   Oxidizes aldehyde to acid.
+*   Can use other oxidants (KMnO4, Ag2O).
+
+**475. Oxidation- Alkene Using Pb(OAc)4**
+*   Glycol cleavage.
+*   1,2-diol -> carbonyls.
+*   Lead tetraacetate.
+
+**476. Oxidation- Alkenes to Ketones (Wacker)**
+*   PdCl2, CuCl, O2.
+*   Terminal alkene -> methyl ketone.
+*   Markovnikov addition of H2O.
+
+**477. Oxidation- Alkenes Using SeO2 to Form Allylic Alcohol**
+*   Allylic oxidation.
+*   Selective for allylic C-H.
+*   Forms allylic alcohol.
+
+**478. Oxidation- Autoxidation Using O2**
+*   Radical chain reaction.
+*   e.g., Cumene -> hydroperoxide.
+*   Initiated by light/heat.
+
+**479. Oxidation- Formation of PCC (CrO3 Equivalent)**
+*   Pyridinium chlorochromate.
+*   Made from CrO3, HCl, pyridine.
+*   Used for alcohol -> aldehyde.
+
+**480. Oxidation- Oxidation of Alkene to Alcohol and Amine Using Osmium Compound**
+*   Not a standard oxidation.
+*   *Note: OsO4 gives diols; amination is different.*
+
+**481. Oxidation- Oxidation of Alkene to Alcohol and Amine Using Sharpless Method**
+*   Sharpless aminohydroxylation.
+*   Uses Os, chiral ligand, nitrogen source.
+*   Forms β-amino alcohol.
+
+**482. Oxidation- Oxidation of Alkene to Allylic Alcohol Using CrO3**
+*   Not selective.
+*   *Note: CrO3 oxidizes alcohols, not directly to allylic alcohol from alkene. SeO2 is used.*
+
+**483. Oxidation- Oxidation of Alkene to Diol Using OsO4**
+*   Syn-dihydroxylation.
+*   Catalytic OsO4 with co-oxidant (NMO).
+*   Stereospecific syn addition.
+
+**484. Oxidation- Oxidation of Alpha-Hydroxy Carboxylic Acid to Aldehyde**
+*   Selective oxidation.
+*   Can use periodate or lead tetraacetate.
+*   Decarboxylative oxidation.
+
+**485. Oxidation- Oxidation of Cyclohexene to Cyclopentane Aldehyde Using Thallium**
+*   Not a common reaction.
+*   *Note: Thallium(III) can mediate ring contractions.*
+
+**486. Oxidation- Oxidation of Diol to Dialdehyde Using NaIO4**
+*   Periodate cleavage.
+*   Breaves C-C bond between diols.
+*   Forms carbonyl compounds.
+
+**487. Oxidation- Oxidation of Diol Using Pb(OAc)4**
+*   Cleaves 1,2-diols.
+*   Similar to periodate.
+*   Forms carbonyl compounds.
+
+**488. Oxidation- Oxidation of Phenol Using Fe(III)**
+*   e.g., Hydroquinone -> quinone.
+*   One-electron oxidation.
+*   Ferric ion as oxidant.
+
+**489. Oxidation- Reaction of Diol with CrO3**
+*   Oxidizes to diketone.
+*   Or cleaves if 1,2-diol.
+*   Depends on conditions.
+
+**490. Oxidation- SeO2 Oxidation of Ketone**
+*   Enolizable ketone -> 1,2-diketone.
+*   Selenium-based oxidation.
+*   Involves enol intermediate.
+
+**491. Reduction- Birch Reduction of Benzene**
+*   Li, Na in NH3(l), ROH.
+*   -> 1,4-cyclohexadiene.
+*   Dissolving metal reduction.
+
+**492. Reduction- Birch Reduction- With Carbonyl Functional Group**
+*   Conjugated diene -> isolated diene.
+*   Carbonyl is reduced to alcohol.
+*   Regiochemistry changes.
+
+**493. Reduction- Diborane Reduction of Carboxylic Acids/Amides**
+*   B2H6 reduces CO2H to CH2OH.
+*   Reduces amides to amines.
+*   Selective.
+
+**494. Reduction- Evans- Beta Hydroxy-Ketone to 1,3-Diol**
+*   Not a standard named reduction.
+*   *Note: β-hydroxyketone can be reduced to 1,3-diol (e.g., with NaBH4).*
+
+**495. Reduction- Metal Ammonia Reduction of Alpha-Beta Unsaturated Ketone (Trans-Decalin)**
+*   Dissolving metal reduction.
+*   1,4-reduction -> enolate -> ketone after workup.
+*   Conjugate reduction.
+
+**496. Reduction- Methylation of Amines Using Formaldehyde and Formic Acid (Eschweiler-Clark)**
+*   Reductive amination.
+*   Formaldehyde methylates, formic acid reduces imine.
+*   Forms N-methylamine.
+
+**497. Reduction- Red-Al? Reduction of Alkyne**
+*   Red-Al is Na[AlH2(OCH2CH2OCH3)2].
+*   Can reduce esters, acids, etc.
+*   For alkynes, similar to LiAlH4.
+
+**498. Reduction- Reduction of Ester to Ketone Using DIBAL-H**
+*   DIBAL-H at low temp.
+*   Stops at aldehyde from ester.
+*   For ketone, need different reagent.
+
+**499. Reduction- Reduction of Ketone- Meerwein-Pondorf-Verley Reaction**
+*   Aluminium alkoxide catalyst.
+*   Hydride transfer from iPrOH.
+*   Oppenauer oxidation in reverse.
+
+### **Ring Synthesis**
+
+**500. 1,3-Dipole Ring Synthesis**
+*   1,3-dipole + dipolarophile.
+*   Forms 5-membered heterocycle.
+*   e.g., isoxazoles, pyrazoles.
+
+**501. Diels-Alder Reaction**
+*   [4+2] cycloaddition.
+*   Forms 6-membered rings.
+*   Versatile for carbocycles and heterocycles.
+
+**502. Diels-Alder to Form Five Membered Ring**
+*   Not standard Diels-Alder.
+*   *Note: Diels-Alder gives 6-membered rings. For 5-membered, use other cycloadditions (e.g., [3+2]).*
+
+**503. Ring Expansion- Demjanov Reaction**
+*   Primary amine with HNO2.
+*   Forms primary carbocation, then rearrangement.
+*   Ring expansion or contraction.
+
+**504. Ring Expansion- Schmidt Reaction**
+*   Ketone + HN3, acid.
+*   Forms lactam via rearrangement.
+*   Ring expansion.
+
+### **Silicon Chemistry**
+
+**505. Acyloin Ring Synthesis**
+*   Not a silicon reaction.
+*   *Note: Acyloin is reductive coupling with Na.*
+
+**506. Allyl Silanes- Formation**
+*   From allylic halides and silyl cuprates.
+*   Or from allyl Grignard + R3SiCl.
+*   Useful nucleophiles.
+
+**507. Allyl Silanes- Reaction with Acetals**
+*   Lewis acid-catalyzed allylation.
+*   Forms homoallylic ether.
+*   C-C bond formation.
+
+**508. Allyl Silanes- Reaction with Acyl Chloride**
+*   Lewis acid-catalyzed.
+*   Forms β,γ-unsaturated ketone.
+*   Acylation reaction.
+
+**509. Allyl Silanes- Reaction with Electrophiles**
+*   Lewis acid activates electrophile.
+*   Si stabilizes β-carbocation (β-effect).
+*   Forms allylated product.
+
+**510. Allyl Silanes- Reaction with t-Butyl-Chloride**
+*   Not reactive under normal conditions.
+*   *Note: t-BuCl does not form a carbocation readily without strong acid.*
+
+**511. Silicon- Baeyer-Villiger Rearrangement**
+*   Not a silicon reaction.
+*   *Note: Baeyer-Villiger is for ketones with peracids.*
+
+**512. Formation of Masked Enolates**
+*   Silyl enol ethers or ketene acetals.
+*   Formed from enolate + R3SiCl.
+*   Protected enolate equivalents.
+
+**513. Paterson Reaction to Form Alkenes from Silyl Stabilised Carbanions**
+*   Not a standard named reaction.
+*   *Note: Paterson is known for aldol reactions.*
+
+**514. Paterson Reaction- Homologation of Aldehydes**
+*   Not a standard named reaction.
+*   *Note: Homologation is often with Wittig or Arndt-Eistert.*
+
+**515. Reaction of Masked Enolate with Electrophile**
+*   Silyl enol ether + E+.
+*   Lewis acid catalyzed.
+*   Forms α-substituted carbonyl.
+
+**516. TMS as Alcohol Protecting Group**
+*   R-OH -> R-OTMS.
+*   Protects OH from reaction.
+*   Removed by acid or F-.
+
+**517. TMS Removal to Give Alcohol**
+*   Acid hydrolysis (H3O+).
+*   Or fluoride source (TBAF).
+*   Deprotection.
+
+**518. Vinyl Silanes- Formation of Cis Vinyl Silanes**
+*   Hydroboration-protodesilylation sequence.
+*   Or reduction of silyl acetylene.
+*   Stereoselective synthesis.
+
+**519. Vinyl Silanes- Formation of Trans Vinyl Silanes**
+*   From silyl acetylene + organocopper.
+*   Or hydrosilylation of alkynes.
+*   Stereoselective synthesis.
+
+**520. Vinyl Silanes- Reaction with Electrophiles**
+*   e.g., With HX, X2.
+*   Ipso substitution, then elimination.
+*   Or protodesilylation.
+
+### **Singlet Oxygen**
+
+**521. Diels-Alder Type Reaction with Diene**
+*   [4+2] cycloaddition.
+*   Forms endoperoxide.
+*   Unstable, can rearrange.
+
+**522. Ene Reaction**
+*   Allylic H abstraction.
+*   Forms hydroperoxide.
+*   Allylic transposition.
+
+**523. Preparation from Dioxygen Bridged Naphthalene**
+*   Not a preparation method.
+*   *Note: Endoperoxides can release singlet O2 upon heating.*
+
+**524. Preparation from Photosensitiser**
+*   Light + dye (e.g., rose bengal, methylene blue).
+*   Energy transfer from triplet sensitizer to 3O2.
+*   Generates 1O2.
+
+**525. [2,2] Cycloaddition to Alkene**
+*   Forms 1,2-dioxetane.
+*   Unstable, cleaves to carbonyls.
+*   Chemiluminescence.
+
+### **Spectroscopy**
+
+**526. IR**
+*   Functional group identification.
+*   Stretching and bending vibrations.
+*   Fingerprint region.
+
+**527. Mass Spectrometry- Common Fragmentations**
+*   Alpha cleavage (next to heteroatom).
+*   McLafferty rearrangement.
+*   Loss of small molecules (H2O, CO).
+
+**528. NMR**
+*   Structure determination.
+*   Chemical shift, integration, coupling.
+*   ¹H and ¹³C most common.
+
+### **Stereoselectivity and Mechanism**
+
+**529. Asymmetric Synthesis- Stereocontrol of Ester Enolate Formation**
+*   Li enolates prefer Z (O-chelated).
+*   K enolates prefer E (non-chelated).
+*   Geometry affects aldol stereochemistry.
+
+**530. Asymmetric Synthesis- Stereocontrol of Ketone Enolate Formation**
+*   Bulky bases give kinetic (less substituted) enolate.
+*   Less bulky bases give thermodynamic (more substituted) enolate.
+*   Solvent and cation matter.
+
+**531. Asymmetric Synthesis- Stereoselectivity of Enolate with Aldehyde (Zimmerman-Traxler)**
+*   Chair-like transition state.
+*   Z-enolate gives syn aldol.
+*   E-enolate gives anti aldol.
+
+**532. Asymmetric Synthesis- Stereoselectivity Using Boron Enolates**
+*   Boron enolates are highly Z-selective.
+*   Tight, ordered transition state.
+*   High diastereoselectivity in aldol.
+
+**533. Hammett Equation- Non-Linear- SN1 Reaction**
+*   Plots of log(k) vs σ are curved.
+*   Change in rate-determining step.
+*   Or change in mechanism.
+
+**534. Acid-Base Catalysis- Epoxide Opening**
+*   Acid catalyzes by protonating epoxide.
+*   Base catalyzes by deprotonating nucleophile.
+*   Regiochemistry differs.
+
+**535. Acid-Base Catalysis- Hydrolysis with Intramolecular Proton Transfer**
+*   Neighboring group participation.
+*   Proton transfer within molecule.
+*   Accelerates reaction.
+
+**536. Acid-Base Catalysis- Intramolecular Proton Transfer**
+*   e.g., in serine proteases.
+*   Catalytic triad (Ser, His, Asp).
+*   Lowers activation energy.
+
+**537. Addition to Alkenes- Asymmetric Epoxidation Using Bleach and Manganese Macrocycle**
+*   Jacobsen/Katsuki epoxidation.
+*   Chiral Mn-salen catalyst.
+*   For cis-alkenes.
+
+**538. Addition to Alkenes- Electrophile Mediated Cyclisation- Cascade**
+*   Initiated by electrophile (e.g., Br+, Hg2+).
+*   Forms multiple rings in one step.
+*   Polyene cyclization.
+
+**539. Addition to Alkenes- Ene Mediated Cyclisation**
+*   Intramolecular ene reaction.
+*   Forms cyclic products.
+*   Concerted pericyclic.
+
+**540. Addition to Alkenes- Epoxidation- Hydrogen Bonding Control**
+*   Catalyst H-bonds to substrate.
+*   Directs epoxidizing agent.
+*   High stereoselectivity.
+
+**541. Addition to Alkenes- AcOH and I2 (Prevost/Woodward Reaction)**
+*   Prevost (dry): anti addition, cyclic ion.
+*   Woodward (wet): syn addition, carbocation.
+*   Forms diol derivatives.
+
+**542. Addition to Alkenes- Sharpless Epoxidation**
+*   For allylic alcohols.
+*   Uses Ti(OiPr)4, chiral tartrate, TBHP.
+*   Predictable enantioselectivity.
+
+**543. Addition to Alkenes- Simmons-Smith Cyclopropanation- Chelation Control**
+*   Allylic OH directs the carbenoid.
+*   Chelation to Zn.
+*   Syn diastereoselectivity.
+
+**544. Addition to Carbonyls- Aldol Reaction**
+*   Stereochemistry defined by enolate geometry and aldehyde approach.
+*   Zimmerman-Traxler model.
+*   Syn or anti diastereomers.
+
+**545. Addition to Carbonyls- Asymmetric Reduction**
+*   Chiral hydride reagents (e.g., CBS catalyst).
+*   Or enzymes.
+*   High enantiomeric excess.
+
+**546. Addition to Carbonyls- Asymmetric Reduction- Chiral Catalyst**
+*   e.g., BINAP-Ru for ketone hydrogenation.
+*   Or CBS borane reduction.
+*   Delivers H from one face.
+
+**547. Addition to Carbonyls- Asymmetric Reduction- Liver Alcohol Dehydrogenase**
+*   Enzyme-catalyzed.
+*   NADH cofactor.
+*   High enantioselectivity.
+
+**548. Addition to Carbonyls- Chelation Control**
+*   Metal (e.g., Mg, Zn) chelates carbonyl and α-substituent.
+*   Directs nucleophile to one face.
+*   Predictable stereochemistry.
+
+**549. Addition to Carbonyls- Felkin-Anh Model**
+*   Nucleophile attacks anti to largest substituent (L).
+*   Staggered transition state.
+*   L perpendicular to C=O.
+
+**550. Addition to Carbonyls- Felkin-Anh Model with Electronegative Group**
+*   Electronegative group (e.g., OR) prefers anti-periplanar to C=O.
+*   Nucleophile attacks anti to the EWG.
+*   Polar Felkin-Anh model.
+
+**551. Gauche Effect with Dioxane**
+*   1,3-dioxane ring prefers equatoral substituents.
+*   Anomeric effect stabilizes certain conformers.
+*   Affects reactivity and NMR.
+
+**552. Hammett Equation- Amide Formation**
+*   Linear free energy relationship.
+*   σ values for substituents.
+*   Measures electronic effects on rate/equilibrium.
+
+**553. Hammett Equation- Non-Linear- Acyl Chloride Hydrolysis**
+*   Curved Hammett plot.
+*   Change in mechanism (e.g., BAC2 -> AAC2).
+*   Or change in RDS.
+
+**554. Hammett Equation- Non-Linear- Change in RDS**
+*   Slope changes at a certain σ value.
+*   Indicates different steps are rate-limiting.
+*   Common in complex mechanisms.
+
+**555. Hammett Equation- Non-Linear- Change in RDS- Imine Formation**
+*   Rate-determining step changes with substituent.
+*   From C-N formation to dehydration.
+*   Curved plot.
+
+**556. Hammett Equation- Non-Linear- Neighbouring Group Participation**
+*   Participation by nearby group accelerates rate.
+*   Not captured by standard σ values.
+*   Deviates from linearity.
+
+**557. Hammett Equation- SN1 Reaction**
+*   Large positive ρ value.
+*   Rate increases with electron-donating groups.
+*   Stabilizes carbocation.
+
+**558. Hammett Equation- SN2 Reaction**
+*   Small ρ value (can be + or -).
+*   Less sensitive to substituents.
+*   Depends on nucleophile and leaving group.
+
+**559. Lone Pair Acceleration of Hydrolysis**
+*   Neighboring group participation.
+*   Lone pair attacks carbonyl, forms intermediate.
+*   Accelerates ester/amide hydrolysis.
+
+**560. Lone Pair Acceleration of Hydrolysis- 1,3-Allylic Strain**
+*   Conformational control.
+*   Strain influences the ability of the lone pair to participate.
+*   Affects rate.
+
+**561. Lone Pair Acceleration of Hydrolysis- Kinetic vs. Thermodynamic**
+*   Participation can give kinetic products.
+*   Thermodynamic control may give different products.
+*   Depends on conditions.
+
+**562. Pyranose Lone Pair Acceleration of Hydrolysis**
+*   In sugars, ring oxygen lone pair can participate.
+*   Accelerates glycoside hydrolysis.
+*   Anchimeric assistance.
+
+### **Strategies in Synthesis**
+
+**563. Alkenes- Modified Julia Olefination- Julia-Kocieński**
+*   Uses heteroarylsulfones (e.g., tetrazole).
+*   Smiles rearrangement.
+*   Forms E-alkene predominantly.
+
+**564. Chemoselectivity- 1,2-Reduction of Alpha,Beta-Unsaturated Ketone- Luche Reaction (CeCl3)**
+*   CeCl3 with NaBH4.
+*   Selective for 1,2-reduction (C=O).
+*   Does not reduce C=C.
+
+**565. Functional Group Interconversions- Corey-Fuchs Reaction- Aldehyde to Alkyne (CBr4 PPh3)**
+*   RCHO -> R-CBr=CH2 (dibromoalkene).
+*   Then with BuLi -> R-C≡CH.
+*   One-carbon homologation to alkyne.
+
+**566. Protecting Groups- Protection of PhOH Using Azomethane**
+*   Not a standard protecting group.
+*   *Note: Phenols are protected as ethers (e.g., methyl, benzyl) or esters.*
+
+**567. Protecting Groups- Use of TBSCl to Protect Most Hindered Alcohol**
+*   Bulky base (e.g., imidazole) used.
+*   Selective for less hindered OH if not controlled.
+*   To protect hindered OH, use specific conditions (e.g., DMAP, heat).
+
+### **Sulphur Chemistry**
+
+**568. Corey-Winter Reaction- Diol to Alkene**
+*   1,2-diol -> thiocarbonate.
+*   Heat with P(III) reagent (e.g., P(OMe)3).
+*   Forms alkene.
+
+**569. Disulphides- Reaction with Sulphuryl Chloride (SO2Cl2)**
+*   Oxidizes thiols to disulfides.
+*   Or chlorinates.
+*   Depends on conditions.
+
+**570. Oxidation of Sulphide to Sulphoxide Using NaIO4**
+*   Selective oxidation.
+*   Stops at sulfoxide.
+*   Mild conditions.
+
+**571. Pummerer Allylation**
+*   Not a standard Pummerer.
+*   *Note: Pummerer gives α-substituted carbonyls from sulfoxides.*
+
+**572. Sulphide- Hydrogenation with Raney Nickel**
+*   Desulfurization.
+*   R-S-R' -> R-H + R'-H.
+*   Cleaves C-S bonds.
+
+**573. Sulphides- Formation of Three Membered Rings from Allyl Sulphide and Michael Acceptor**
+*   Not a standard reaction.
+*   *Note: Sulfur ylids form epoxides from carbonyls.*
+
+**574. Sulphides- Pummerer Reaction to Form Chlorosulphides**
+*   Sulfoxide + Ac2O or TFAA.
+*   Forms α-acetoxysulfide or α-chlorosulfide.
+*   Reactive intermediate.
+
+**575. Sulphides- Reaction of Allyl Sulphide with Electrophile**
+*   Forms sulfonium ion.
+*   Can undergo [2,3]-sigmatropic rearrangement.
+*   Forms allylically substituted product.
+
+**576. Sulphides- Reaction of Beta-Stabilised Carbocation to Form Alkene**
+*   Not a standard sulfur reaction.
+*   *Note: β-Elimination from sulfonium salts gives alkenes.*
+
+**577. Sulphides- Swern Oxidation- Alcohol to Aldehyde**
+*   DMSO, (COCl)2, then base.
+*   Key: dimethyl sulfide is byproduct.
+*   Mild oxidation.
+
+**578. Sulphones - Stabilised Anion as Nucleophile**
+*   α-Sulphonyl carbanion is stabilized.
+*   Good nucleophile for alkylation, Michael.
+*   Julia olefination uses this.
+
+**579. Sulphones- Julia Olefin Synthesis**
+*   Phenyl sulfone anion + carbonyl -> β-hydroxysulfone.
+*   Acetylation then reductive elimination.
+*   Forms alkene (E or Z mix).
+
+**580. Sulphonium Salts- Preparation from Sulphide and MeI**
+*   R2S + CH3I -> R2S+CH3 I-.
+*   Alkylation of sulfur.
+*   Good alkylating agents.
+
+**581. Sulphonium Salts- Intramolecular Reaction with Electrophile**
+*   Not standard.
+*   *Note: Sulfonium salts are electrophiles, not nucleophiles.*
+
+**582. Sulphonium Ylids- Epoxides from Sulphonium Ylids**
+*   Ylid + carbonyl -> epoxide.
+*   Corey-Chaykovsky reaction.
+*   Forms oxirane.
+
+**583. Sulphonium Ylids- (Stabilised) Conjugate Addition**
+*   Stabilized ylids can do Michael addition.
+*   Then intramolecular SN2.
+*   Forms cyclopropane.
+
+**584. Sulphoxide- Ylid to Cyclise (Ninhydrin Formation)**
+*   Not a standard reaction.
+*   *Note: Ninhydrin is from hydrindantin oxidation.*
+
+**585. Sulphoxide- Ylid with Sigmatropic Rearrangement**
+*   [2,3]-sigmatropic of sulfoxide ylid.
+*   e.g., Mislow-Evans rearrangement.
+*   Allylic transposition.
+
+**586. Sulphoxide- [2,3] Sigma-Tropic Shift**
+*   Concerted pericyclic.
+*   e.g., in sulfoxide ylids or allylic sulfoxides.
+*   Stereospecific.
+
+**587. Sulphoxides- Allylic Sulphoxide Rearrangement to Sulphenate Ester**
+*   [2,3]-sigmatropic rearrangement.
+*   Allyl sulfoxide -> allyl sulfenate.
+*   Then [2,3] or [3,3] to other products.
+
+**588. Sulphoxides- Elimination**
+*   Syn elimination.
+*   Forms alkene.
+*   e.g., from β-hydroxysulfoxide.
+
+**589. Sulphoxides- Pummerer Reaction**
+*   Sulfoxide + anhydride -> α-acetoxysulfide.
+*   Reactive electrophile at α-carbon.
+*   Useful for functionalization.
+
+**590. Sulphoxides- Pummerer Reaction- Electrophilic Aromatic Substitution**
+*   Pummerer intermediate attacks arene.
+*   Forms α-aryl sulfide.
+*   Friedel-Crafts type.
+
+**591. Sulphonium Ylids- (Stabilised) Conjugate Addition**
+*   As above (#583).
+*   Michael addition then cyclization.
+
+**592. Thioacetal- Ketone Fragmentation**
+*   Not standard.
+*   *Note: Thioacetals are protecting groups; fragmentation is not common.*
+
+**593. Thioacetals- Formation from Formaldehyde**
+*   Thiol + HCHO -> dithiane.
+*   Forms 1,3-dithiane.
+*   Used as acyl anion equivalent (umpolung).
+
+**594. Thioacetals- Hydrolysis Using HgCl2**
+*   Deprotection of thioacetal.
+*   Hg2+ coordinates S, promotes hydrolysis.
+*   Regenerates carbonyl.
+
+**595. Thioacetals- Hydrolysis via Methylation**
+*   S-alkylation with MeI -> sulfonium salt.
+*   Then hydrolysis.
+*   Alternative deprotection.
+
+**596. Thioacetals- Hydrolysis via Oxidation**
+*   Oxidation of S to sulfoxide/sulfone.
+*   Activates towards hydrolysis.
+*   Mild deprotection.
+
+**597. Thiol Chlorides - Electrophilic Addition to Alkene**
+*   RSCI adds to alkene.
+*   Forms β-chlorosulfide.
+*   Anti addition.
+
+**598. Thiol- Acting as Nucleophile**
+*   RS- is a good nucleophile.
+*   SN2 with alkyl halides -> sulfide.
+*   Conjugate addition.
+
+**599. TsCl as Nucleophile- Reaction with Zn**
+*   Not standard.
+*   *Note: TsCl is an electrophile (tosyl chloride). Zn reduces it.*
+
+### **Transition Metal Chemistry**
+
+**600. Molybdenum and Ruthenium- Cross-Metathesis (CM)**
+*   Exchange of alkylidene groups between two alkenes.
+*   Forms new alkenes.
+*   Grubbs (Ru) and Schrock (Mo) catalysts.
+
+**601. Molybdenum and Ruthenium- Ring Closing Metathesis (RCM)**
+*   Diene -> cyclic alkene.
+*   Driven by entropy/ring strain.
+*   Forms rings.
+
+**602. Palladium- Buchwald-Hartwig Coupling- Catalytic Cycle**
+*   Pd(0) -> Pd(II) oxidative addition.
+*   Amine binds, deprotonation.
+*   Reductive elimination -> C-N bond.
+
+**603. Palladium- Conversion of Pd(II) to Pd(0)**
+*   Reduction step.
+*   Often by phosphine or amine.
+*   Necessary for catalytic cycle.
+
+**604. Palladium- Heck- Alkene Isomerisation**
+*   Pd-H can isomerize double bond.
+*   Can give terminal alkene from internal.
+*   Or vice versa.
+
+**605. Palladium- Heck- Alkene Isomerisation to Give Thermodynamic Product**
+*   Pd-H addition/elimination.
+*   Reaches more stable isomer.
+*   Conjugated system favored.
+
+**606. Palladium- Heck- Catalytic Cycle**
+*   Pd(0) oxidative addition.
+*   Alkene insertion (carbopalladation).
+*   β-Hydride elimination.
+
+**607. Palladium- Heck- Catalytic Cycle (With Silver Salt)**
+*   Silver salt scavenges halide (X-).
+*   Prevents Pd precipitation.
+*   Accelerates reaction.
+
+**608. Palladium- Heck- Cyclisation with Alkene Isomerisation**
+*   Intramolecular Heck.
+*   Followed by Pd-H isomerization.
+*   Forms conjugated system.
+
+**609. Palladium- Heck- Enantioselective**
+*   Chiral ligands on Pd.
+*   Induces asymmetry in alkene insertion.
+*   Forms enantiomerically enriched product.
+
+**610. Palladium- Heck- Intramolecular Endo Cyclisation**
+*   Alkene tethered to aryl halide.
+*   Cyclization forms fused ring.
+*   "Endo" = trig mode (Baldwin).
+
+**611. Palladium- Heck- Intramolecular Exo Cyclisation**
+*   Alkene tethered to aryl halide.
+*   Cyclization forms bridged ring.
+*   "Exo" = tet mode (Baldwin).
+
+**612. Palladium- Heck- Regioselectivity in Carbopalladation Step**
+*   Pd adds to less substituted alkene carbon.
+*   Forms more stable (substituted) alkyl-Pd.
+*   Markovnikov-like.
+
+**613. Palladium- Heck- Tandem Reaction**
+*   Multiple steps in one pot.
+*   e.g., Heck then cyclization.
+*   Efficient synthesis.
+
+**614. Palladium- Hiyama- Catalytic Cycle**
+*   Couples organosilicon with organic halide.
+*   Requires activator (F- or OH-).
+*   Transmetallation step.
+
+**615. Palladium- Sonogashira- Catalytic Cycle**
+*   Couples terminal alkyne with aryl/vinyl halide.
+*   Requires CuI co-catalyst.
+*   Forms Csp2-Csp bond.
+
+**616. Palladium- Sonogashira- Catalytic Cycle (With CuI Catalyst)**
+*   CuI transmetallates from alkyne.
+*   Then transfers to Pd.
+*   Key role of copper.
+
+**617. Palladium- Stille- Carbonylation Using CO**
+*   CO inserts into Pd-alkyl bond.
+*   Forms acyl-Pd intermediate.
+*   Then transmetallation/reductive elimination gives ketone.
+
+**618. Palladium- Stille- Catalytic Cycle**
+*   Oxidative addition.
+*   Transmetallation from SnR3.
+*   Reductive elimination.
+
+**619. Palladium- Stille- No Beta Hydrogens Present After Carbopalladation**
+*   Prevents β-hydride elimination.
+*   Allows other pathways (e.g., CO insertion).
+*   For ketone synthesis.
+
+**620. Palladium- Stille- Retention of Configuration in Transmetallation Step**
+*   Stereochemistry at Sn is retained.
+*   Transferred to Pd.
+*   Stereospecific coupling.
+
+**621. Palladium- Suzuki- Catalytic Cycle**
+*   Oxidative addition.
+*   Transmetallation from B(OR)3.
+*   Reductive elimination.
+
+**622. Palladium- Tsuji-Trost- Catalytic Cycle**
+*   Allylic C-X bond oxidative addition.
+*   Forms π-allyl-Pd complex.
+*   Nucleophile attacks allyl.
+
+**623. Palladium- Tsuji-Trost- Cycloaddition (Formation of 1,3-Dipole Equivalent)**
+*   Pd stabilizes allyl cation.
+*   Can react as dipole in cycloadditions.
+*   Forms rings.
+
+**624. Palladium- Tsuji-Trost- Nucleophilic Attack of Vinyl Epoxides**
+*   Epoxide opens to π-allyl-Pd.
+*   Nucleophile attacks.
+*   Forms 1,4-dicarbonyl derivative.
+
+**625. Palladium- Tsuji-Trost- Stereochemistry of Allylic Substitution**
+*   Nucleophile attacks anti to Pd.
+*   Overall stereochemistry depends on starting material.
+*   Can lead to inversion or retention.
+
+**626. Palladium- Wacker- Cyclisation**
+*   Intramolecular Wacker oxidation.
+*   Forms cyclic ketone.
+*   Endo mode favored.
